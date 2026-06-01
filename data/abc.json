@@ -1,0 +1,1425 @@
+{
+  "name": "Enterprise ERP Facts",
+  "description": "100 enterprise ERP facts drawn from an ERP system. Covers item descriptions, net weights, volumes, retail prices, BOM components, vendor data, aggregate sales, and warehouse locations. The model has no parametric knowledge of these internal records.",
+  "num_facts": 100,
+  "num_questions": 100,
+  "source": "ERP",
+  "prompt": {
+    "system": "You are an ERP assistant, a manufacturing company.  Answer questions using ONLY the information provided below.  Give a short, direct answer (1-5 words).  If the information is not available, say 'UNKNOWN'.",
+    "user_template": "Here is the company's ERP information:\n{context}\n\nQuestion: {question}\nAnswer:"
+  },
+  "facts": [
+    {
+      "id": 1,
+      "text": "Item 1014 is 'Hyaluronic Plump Serum'.",
+      "clean_line": "1. Item 1014 is 'Hyaluronic Plump Serum'.",
+      "corrupted_line": "1. Item 1014 is 'Snow Mushroom Plump Essence'."
+    },
+    {
+      "id": 2,
+      "text": "Item A5134UNI is 'Stem Cell Renewal Essence'.",
+      "clean_line": "2. Item A5134UNI is 'Stem Cell Renewal Essence'.",
+      "corrupted_line": "2. Item A5134UNI is 'Detox Charcoal Body Scrub'."
+    },
+    {
+      "id": 3,
+      "text": "Item A520790 is 'Sea Kelp Body Wash'.",
+      "clean_line": "3. Item A520790 is 'Sea Kelp Body Wash'.",
+      "corrupted_line": "3. Item A520790 is 'Tea Tree Spot Gel'."
+    },
+    {
+      "id": 4,
+      "text": "Item 1013 is 'BHA Clear Skin Serum'.",
+      "clean_line": "4. Item 1013 is 'BHA Clear Skin Serum'.",
+      "corrupted_line": "4. Item 1013 is 'Turmeric Glow Mask'."
+    },
+    {
+      "id": 5,
+      "text": "Item 1017 is 'Oat Enzyme Gentle Cleanser'.",
+      "clean_line": "5. Item 1017 is 'Oat Enzyme Gentle Cleanser'.",
+      "corrupted_line": "5. Item 1017 is 'Even Tone Day Cream'."
+    },
+    {
+      "id": 6,
+      "text": "Item 200044 is 'Silky Smooth Body Butter'.",
+      "clean_line": "6. Item 200044 is 'Silky Smooth Body Butter'.",
+      "corrupted_line": "6. Item 200044 is 'Jojoba Bead Exfoliator'."
+    },
+    {
+      "id": 7,
+      "text": "Item 200041 is 'Shea Butter Repair Balm'.",
+      "clean_line": "7. Item 200041 is 'Shea Butter Repair Balm'.",
+      "corrupted_line": "7. Item 200041 is 'Bakuchiol Renewal Cream'."
+    },
+    {
+      "id": 8,
+      "text": "Item 200045 is 'Floral Face Mist'.",
+      "clean_line": "8. Item 200045 is 'Floral Face Mist'.",
+      "corrupted_line": "8. Item 200045 is 'Chia Seed Hydrating Mist'."
+    },
+    {
+      "id": 9,
+      "text": "Item B200002 is 'Mango Butter Body Cream'.",
+      "clean_line": "9. Item B200002 is 'Mango Butter Body Cream'.",
+      "corrupted_line": "9. Item B200002 is 'Tea Tree Spot Gel'."
+    },
+    {
+      "id": 10,
+      "text": "Item 200039 is 'Peppermint Foot Cream'.",
+      "clean_line": "10. Item 200039 is 'Peppermint Foot Cream'.",
+      "corrupted_line": "10. Item 200039 is 'Chamomile Gentle Cleanser'."
+    },
+    {
+      "id": 11,
+      "text": "Item 1015 is 'Revive Scalp Shampoo'.",
+      "clean_line": "11. Item 1015 is 'Revive Scalp Shampoo'.",
+      "corrupted_line": "11. Item 1015 is 'Aloe Vera Hydrating Gel'."
+    },
+    {
+      "id": 12,
+      "text": "Item A508790 is 'Aloe Vera Hydrating Gel'.",
+      "clean_line": "12. Item A508790 is 'Aloe Vera Hydrating Gel'.",
+      "corrupted_line": "12. Item A508790 is 'Oat Enzyme Gentle Cleanser'."
+    },
+    {
+      "id": 13,
+      "text": "Item 1016 is 'Velvet Calm Body Lotion'.",
+      "clean_line": "13. Item 1016 is 'Velvet Calm Body Lotion'.",
+      "corrupted_line": "13. Item 1016 is 'Micellar Water Cleanser'."
+    },
+    {
+      "id": 14,
+      "text": "Item 200043 is 'Even Tone Day Cream'.",
+      "clean_line": "14. Item 200043 is 'Even Tone Day Cream'.",
+      "corrupted_line": "14. Item 200043 is 'Collagen Firming Lotion'."
+    },
+    {
+      "id": 15,
+      "text": "Item A6306 is 'Soft Touch Hand Cream'.",
+      "clean_line": "15. Item A6306 is 'Soft Touch Hand Cream'.",
+      "corrupted_line": "15. Item A6306 is 'Chamomile Gentle Cleanser'."
+    },
+    {
+      "id": 16,
+      "text": "The net weight of 'Zinc PCA Oil Control Serum' (item 1001) is 0.57 kg.",
+      "clean_line": "16. The net weight of 'Zinc PCA Oil Control Serum' (item 1001) is 0.57 kg.",
+      "corrupted_line": "16. The net weight of 'Zinc PCA Oil Control Serum' (item 1001) is 0.95 kg."
+    },
+    {
+      "id": 17,
+      "text": "The net weight of 'Peptide Repair Eye Gel' (item 200009) is 0.13 kg.",
+      "clean_line": "17. The net weight of 'Peptide Repair Eye Gel' (item 200009) is 0.13 kg.",
+      "corrupted_line": "17. The net weight of 'Peptide Repair Eye Gel' (item 200009) is 0.088 kg."
+    },
+    {
+      "id": 18,
+      "text": "The net weight of 'After Sun Soothing Gel' (item 200028) is 0.017 kg.",
+      "clean_line": "18. The net weight of 'After Sun Soothing Gel' (item 200028) is 0.017 kg.",
+      "corrupted_line": "18. The net weight of 'After Sun Soothing Gel' (item 200028) is 0.009 kg."
+    },
+    {
+      "id": 19,
+      "text": "The net weight of 'Detox Charcoal Body Scrub' (item 200024) is 1.1 kg.",
+      "clean_line": "19. The net weight of 'Detox Charcoal Body Scrub' (item 200024) is 1.1 kg.",
+      "corrupted_line": "19. The net weight of 'Detox Charcoal Body Scrub' (item 200024) is 0.629 kg."
+    },
+    {
+      "id": 20,
+      "text": "The net weight of 'Oat Milk Calming Lotion' (item 1012) is 0.8 kg.",
+      "clean_line": "20. The net weight of 'Oat Milk Calming Lotion' (item 1012) is 0.8 kg.",
+      "corrupted_line": "20. The net weight of 'Oat Milk Calming Lotion' (item 1012) is 0.384 kg."
+    },
+    {
+      "id": 21,
+      "text": "The net weight of 'Cucumber Refresh Gel' (item 200015) is 0.31 kg.",
+      "clean_line": "21. The net weight of 'Cucumber Refresh Gel' (item 200015) is 0.31 kg.",
+      "corrupted_line": "21. The net weight of 'Cucumber Refresh Gel' (item 200015) is 0.108 kg."
+    },
+    {
+      "id": 22,
+      "text": "The net weight of 'Sun Shield Moisturiser' (item 200032) is 0.017 kg.",
+      "clean_line": "22. The net weight of 'Sun Shield Moisturiser' (item 200032) is 0.017 kg.",
+      "corrupted_line": "22. The net weight of 'Sun Shield Moisturiser' (item 200032) is 0.031 kg."
+    },
+    {
+      "id": 23,
+      "text": "The net weight of 'Zinc PCA Oil Control Serum' (item B1001) is 0.57 kg.",
+      "clean_line": "23. The net weight of 'Zinc PCA Oil Control Serum' (item B1001) is 0.57 kg.",
+      "corrupted_line": "23. The net weight of 'Zinc PCA Oil Control Serum' (item B1001) is 0.203 kg."
+    },
+    {
+      "id": 24,
+      "text": "The net weight of 'Glutathione Glow Serum' (item 1007) is 0.24 kg.",
+      "clean_line": "24. The net weight of 'Glutathione Glow Serum' (item 1007) is 0.24 kg.",
+      "corrupted_line": "24. The net weight of 'Glutathione Glow Serum' (item 1007) is 0.148 kg."
+    },
+    {
+      "id": 25,
+      "text": "The net weight of 'Resveratrol Age Serum' (item B200001) is 0.09 kg.",
+      "clean_line": "25. The net weight of 'Resveratrol Age Serum' (item B200001) is 0.09 kg.",
+      "corrupted_line": "25. The net weight of 'Resveratrol Age Serum' (item B200001) is 0.218 kg."
+    },
+    {
+      "id": 26,
+      "text": "The unit volume of 'Pore Refine Essence' (item 200030) is 100 ml.",
+      "clean_line": "26. The unit volume of 'Pore Refine Essence' (item 200030) is 100 ml.",
+      "corrupted_line": "26. The unit volume of 'Pore Refine Essence' (item 200030) is 37 ml."
+    },
+    {
+      "id": 27,
+      "text": "The unit volume of 'Brightening Azelaic Gel' (item 200022) is 24 ml.",
+      "clean_line": "27. The unit volume of 'Brightening Azelaic Gel' (item 200022) is 24 ml.",
+      "corrupted_line": "27. The unit volume of 'Brightening Azelaic Gel' (item 200022) is 46 ml."
+    },
+    {
+      "id": 28,
+      "text": "The unit volume of 'Green Tea Antioxidant Toner' (item 1009) is 200 ml.",
+      "clean_line": "28. The unit volume of 'Green Tea Antioxidant Toner' (item 1009) is 200 ml.",
+      "corrupted_line": "28. The unit volume of 'Green Tea Antioxidant Toner' (item 1009) is 499 ml."
+    },
+    {
+      "id": 29,
+      "text": "The unit volume of 'Licorice Root Even Cream' (item 200034) is 500 ml.",
+      "clean_line": "29. The unit volume of 'Licorice Root Even Cream' (item 200034) is 500 ml.",
+      "corrupted_line": "29. The unit volume of 'Licorice Root Even Cream' (item 200034) is 711 ml."
+    },
+    {
+      "id": 30,
+      "text": "The unit volume of 'Pure Mint Shower Gel' (item 1010) is 500 ml.",
+      "clean_line": "30. The unit volume of 'Pure Mint Shower Gel' (item 1010) is 500 ml.",
+      "corrupted_line": "30. The unit volume of 'Pure Mint Shower Gel' (item 1010) is 226 ml."
+    },
+    {
+      "id": 31,
+      "text": "The unit volume of 'Alpha Arbutin Dark Spot Serum' (item 200036) is 200 ml.",
+      "clean_line": "31. The unit volume of 'Alpha Arbutin Dark Spot Serum' (item 200036) is 200 ml.",
+      "corrupted_line": "31. The unit volume of 'Alpha Arbutin Dark Spot Serum' (item 200036) is 96 ml."
+    },
+    {
+      "id": 32,
+      "text": "The unit volume of 'Papaya Brightening Mask' (item 200020) is 200 ml.",
+      "clean_line": "32. The unit volume of 'Papaya Brightening Mask' (item 200020) is 200 ml.",
+      "corrupted_line": "32. The unit volume of 'Papaya Brightening Mask' (item 200020) is 575 ml."
+    },
+    {
+      "id": 33,
+      "text": "The unit volume of 'Tranexamic Tone Corrector' (item 200037) is 100 ml.",
+      "clean_line": "33. The unit volume of 'Tranexamic Tone Corrector' (item 200037) is 100 ml.",
+      "corrupted_line": "33. The unit volume of 'Tranexamic Tone Corrector' (item 200037) is 60 ml."
+    },
+    {
+      "id": 34,
+      "text": "Item B200002 ('Mango Butter Body Cream') belongs to Inventory Posting Group 'HAIRCARE-RETAIL'.",
+      "clean_line": "34. Item B200002 ('Mango Butter Body Cream') belongs to Inventory Posting Group 'HAIRCARE-RETAIL'.",
+      "corrupted_line": "34. Item B200002 ('Mango Butter Body Cream') belongs to Inventory Posting Group 'SKINCARE-RETAIL'."
+    },
+    {
+      "id": 35,
+      "text": "Item RÅ 6731 ('Bakery Oat Body Lotion') belongs to Inventory Posting Group 'FINISHED-GOODS'.",
+      "clean_line": "35. Item RÅ 6731 ('Bakery Oat Body Lotion') belongs to Inventory Posting Group 'FINISHED-GOODS'.",
+      "corrupted_line": "35. Item RÅ 6731 ('Bakery Oat Body Lotion') belongs to Inventory Posting Group 'RAW-MATERIALS'."
+    },
+    {
+      "id": 36,
+      "text": "Item RÅ 4177 ('Glow Daily Face Serum') belongs to Inventory Posting Group 'FINISHED-GOODS'.",
+      "clean_line": "36. Item RÅ 4177 ('Glow Daily Face Serum') belongs to Inventory Posting Group 'FINISHED-GOODS'.",
+      "corrupted_line": "36. Item RÅ 4177 ('Glow Daily Face Serum') belongs to Inventory Posting Group 'BODYCARE-RETAIL'."
+    },
+    {
+      "id": 37,
+      "text": "Item B1002 ('Retinol Renewal Cream') belongs to Inventory Posting Group 'HAIRCARE-RETAIL'.",
+      "clean_line": "37. Item B1002 ('Retinol Renewal Cream') belongs to Inventory Posting Group 'HAIRCARE-RETAIL'.",
+      "corrupted_line": "37. Item B1002 ('Retinol Renewal Cream') belongs to Inventory Posting Group 'ACCESSORIES'."
+    },
+    {
+      "id": 38,
+      "text": "Item UNIT-TUB 5224UNI ('Coconut Milk Shower Wash') belongs to Inventory Posting Group 'PACKAGING'.",
+      "clean_line": "38. Item UNIT-TUB 5224UNI ('Coconut Milk Shower Wash') belongs to Inventory Posting Group 'PACKAGING'.",
+      "corrupted_line": "38. Item UNIT-TUB 5224UNI ('Coconut Milk Shower Wash') belongs to Inventory Posting Group 'BODYCARE-RETAIL'."
+    },
+    {
+      "id": 39,
+      "text": "Item UNIT-TUB 522490M ('Argan Oil Hair Serum') belongs to Inventory Posting Group 'PACKAGING'.",
+      "clean_line": "39. Item UNIT-TUB 522490M ('Argan Oil Hair Serum') belongs to Inventory Posting Group 'PACKAGING'.",
+      "corrupted_line": "39. Item UNIT-TUB 522490M ('Argan Oil Hair Serum') belongs to Inventory Posting Group 'BULK-COMPOUNDS'."
+    },
+    {
+      "id": 40,
+      "text": "Item BULK1003 ('Scalp Revive Hair Mask') belongs to Inventory Posting Group 'BULK-COMPOUNDS'.",
+      "clean_line": "40. Item BULK1003 ('Scalp Revive Hair Mask') belongs to Inventory Posting Group 'BULK-COMPOUNDS'.",
+      "corrupted_line": "40. Item BULK1003 ('Scalp Revive Hair Mask') belongs to Inventory Posting Group 'PACKAGING'."
+    },
+    {
+      "id": 41,
+      "text": "Item BULK1004 ('HerbalCalm Active Blend') belongs to Inventory Posting Group 'BULK-COMPOUNDS'.",
+      "clean_line": "41. Item BULK1004 ('HerbalCalm Active Blend') belongs to Inventory Posting Group 'BULK-COMPOUNDS'.",
+      "corrupted_line": "41. Item BULK1004 ('HerbalCalm Active Blend') belongs to Inventory Posting Group 'FINISHED-GOODS'."
+    },
+    {
+      "id": 42,
+      "text": "The recommended retail price (RRP) for 'Witch Hazel Pore Toner' (item 1008) is 29.99 DKK.",
+      "clean_line": "42. The recommended retail price (RRP) for 'Witch Hazel Pore Toner' (item 1008) is 29.99 DKK.",
+      "corrupted_line": "42. The recommended retail price (RRP) for 'Witch Hazel Pore Toner' (item 1008) is 10.012 DKK."
+    },
+    {
+      "id": 43,
+      "text": "The recommended retail price (RRP) for 'Bamboo Charcoal Detox Bar' (item 200006) is 252.99 DKK.",
+      "clean_line": "43. The recommended retail price (RRP) for 'Bamboo Charcoal Detox Bar' (item 200006) is 252.99 DKK.",
+      "corrupted_line": "43. The recommended retail price (RRP) for 'Bamboo Charcoal Detox Bar' (item 200006) is 541.14 DKK."
+    },
+    {
+      "id": 44,
+      "text": "The recommended retail price (RRP) for 'Centella Calm Essence' (item 200010) is 336.99 DKK.",
+      "clean_line": "44. The recommended retail price (RRP) for 'Centella Calm Essence' (item 200010) is 336.99 DKK.",
+      "corrupted_line": "44. The recommended retail price (RRP) for 'Centella Calm Essence' (item 200010) is 121.927 DKK."
+    },
+    {
+      "id": 45,
+      "text": "The recommended retail price (RRP) for 'Deep Cleanse Face Scrub' (item 301) is 196.99 DKK.",
+      "clean_line": "45. The recommended retail price (RRP) for 'Deep Cleanse Face Scrub' (item 301) is 196.99 DKK.",
+      "corrupted_line": "45. The recommended retail price (RRP) for 'Deep Cleanse Face Scrub' (item 301) is 309.662 DKK."
+    },
+    {
+      "id": 46,
+      "text": "The recommended retail price (RRP) for 'Arctic Berry Moisturiser' (item 1004) is 29.99 DKK.",
+      "clean_line": "46. The recommended retail price (RRP) for 'Arctic Berry Moisturiser' (item 1004) is 29.99 DKK.",
+      "corrupted_line": "46. The recommended retail price (RRP) for 'Arctic Berry Moisturiser' (item 1004) is 12.961 DKK."
+    },
+    {
+      "id": 47,
+      "text": "The recommended retail price (RRP) for 'Niacinamide Pore Serum' (item 200014) is 505.99 DKK.",
+      "clean_line": "47. The recommended retail price (RRP) for 'Niacinamide Pore Serum' (item 200014) is 505.99 DKK.",
+      "corrupted_line": "47. The recommended retail price (RRP) for 'Niacinamide Pore Serum' (item 200014) is 218.758 DKK."
+    },
+    {
+      "id": 48,
+      "text": "The recommended retail price (RRP) for 'Vitamin E Repair Oil' (item 1005) is 437.99 DKK.",
+      "clean_line": "48. The recommended retail price (RRP) for 'Vitamin E Repair Oil' (item 1005) is 437.99 DKK.",
+      "corrupted_line": "48. The recommended retail price (RRP) for 'Vitamin E Repair Oil' (item 1005) is 756.586 DKK."
+    },
+    {
+      "id": 49,
+      "text": "The recommended retail price (RRP) for 'Luminos Daily Face Wash' (item 1002) is 561.99 DKK.",
+      "clean_line": "49. The recommended retail price (RRP) for 'Luminos Daily Face Wash' (item 1002) is 561.99 DKK.",
+      "corrupted_line": "49. The recommended retail price (RRP) for 'Luminos Daily Face Wash' (item 1002) is 1630.969 DKK."
+    },
+    {
+      "id": 50,
+      "text": "The recommended retail price (RRP) for 'Mandelic Acid Exfoliator' (item 200025) is 421.99 DKK.",
+      "clean_line": "50. The recommended retail price (RRP) for 'Mandelic Acid Exfoliator' (item 200025) is 421.99 DKK.",
+      "corrupted_line": "50. The recommended retail price (RRP) for 'Mandelic Acid Exfoliator' (item 200025) is 630.764 DKK."
+    },
+    {
+      "id": 51,
+      "text": "The recommended retail price (RRP) for 'Avocado Deep Conditioner' (item 200012) is 843.99 DKK.",
+      "clean_line": "51. The recommended retail price (RRP) for 'Avocado Deep Conditioner' (item 200012) is 843.99 DKK.",
+      "corrupted_line": "51. The recommended retail price (RRP) for 'Avocado Deep Conditioner' (item 200012) is 2174.534 DKK."
+    },
+    {
+      "id": 52,
+      "text": "The bulk mixture used in 'Glycolic Renewal Toner' (item 200031) is 'ZincControl Oil Base' (component BULK1008).",
+      "clean_line": "52. The bulk mixture used in 'Glycolic Renewal Toner' (item 200031) is 'ZincControl Oil Base' (component BULK1008).",
+      "corrupted_line": "52. The bulk mixture used in 'Glycolic Renewal Toner' (item 200031) is 'CocoaShea Butter Base' (component BULK1014)."
+    },
+    {
+      "id": 53,
+      "text": "The bulk mixture used in 'Ferulic Acid Booster' (item 200018) is 'MarineCollagen Base' (component BULK1011).",
+      "clean_line": "53. The bulk mixture used in 'Ferulic Acid Booster' (item 200018) is 'MarineCollagen Base' (component BULK1011).",
+      "corrupted_line": "53. The bulk mixture used in 'Ferulic Acid Booster' (item 200018) is 'HerbalCalm Active Blend' (component BULK1009)."
+    },
+    {
+      "id": 54,
+      "text": "The bulk mixture used in 'Kaolin Clay Pore Mask' (item 200019) is 'AlphaGlow Acid Blend' (component BULK1012).",
+      "clean_line": "54. The bulk mixture used in 'Kaolin Clay Pore Mask' (item 200019) is 'AlphaGlow Acid Blend' (component BULK1012).",
+      "corrupted_line": "54. The bulk mixture used in 'Kaolin Clay Pore Mask' (item 200019) is 'BirchWater Toner Base' (component BULK1015)."
+    },
+    {
+      "id": 55,
+      "text": "The bulk mixture used in 'Vitamin C Brightening Serum' (item 200008) is 'ClearFoam Cleanse Mix' (component BULK1013).",
+      "clean_line": "55. The bulk mixture used in 'Vitamin C Brightening Serum' (item 200008) is 'ClearFoam Cleanse Mix' (component BULK1013).",
+      "corrupted_line": "55. The bulk mixture used in 'Vitamin C Brightening Serum' (item 200008) is 'MarineCollagen Base' (component BULK1007)."
+    },
+    {
+      "id": 56,
+      "text": "The bulk mixture used in 'Lavender Sleep Balm' (item 200021) is 'FirmLift Peptide Blend' (component BULK1006).",
+      "clean_line": "56. The bulk mixture used in 'Lavender Sleep Balm' (item 200021) is 'FirmLift Peptide Blend' (component BULK1006).",
+      "corrupted_line": "56. The bulk mixture used in 'Lavender Sleep Balm' (item 200021) is 'MarineCollagen Base' (component BULK1010)."
+    },
+    {
+      "id": 57,
+      "text": "The bulk mixture used in 'Lactic Acid Resurfacer' (item 200023) is 'NightRepair Cell Blend' (component BULK1005).",
+      "clean_line": "57. The bulk mixture used in 'Lactic Acid Resurfacer' (item 200023) is 'NightRepair Cell Blend' (component BULK1005).",
+      "corrupted_line": "57. The bulk mixture used in 'Lactic Acid Resurfacer' (item 200023) is 'OatMilk Comfort Base' (component BULK1001)."
+    },
+    {
+      "id": 58,
+      "text": "The bulk mixture used in 'Bright Spot Corrector' (item 200029) is 'SilkEmul Lotion Base' (component BULK1017).",
+      "clean_line": "58. The bulk mixture used in 'Bright Spot Corrector' (item 200029) is 'SilkEmul Lotion Base' (component BULK1017).",
+      "corrupted_line": "58. The bulk mixture used in 'Bright Spot Corrector' (item 200029) is 'BirchWater Toner Base' (component BULK1002)."
+    },
+    {
+      "id": 59,
+      "text": "The bulk mixture used in 'Charcoal Purify Mask' (item 200003) is 'VelvetRich Body Blend' (component BULK1007).",
+      "clean_line": "59. The bulk mixture used in 'Charcoal Purify Mask' (item 200003) is 'VelvetRich Body Blend' (component BULK1007).",
+      "corrupted_line": "59. The bulk mixture used in 'Charcoal Purify Mask' (item 200003) is 'AquaBase Hydra Blend' (component BULK1017)."
+    },
+    {
+      "id": 60,
+      "text": "The bulk mixture used in 'Birch Water Balancing Toner' (item 200004) is 'GreenCalm Soothing Base' (component BULK1010).",
+      "clean_line": "60. The bulk mixture used in 'Birch Water Balancing Toner' (item 200004) is 'GreenCalm Soothing Base' (component BULK1010).",
+      "corrupted_line": "60. The bulk mixture used in 'Birch Water Balancing Toner' (item 200004) is 'CeraFix Barrier Blend' (component BULK1007)."
+    },
+    {
+      "id": 61,
+      "text": "The bulk mixture used in 'Avocado Deep Conditioner' (item 200012) is 'PureBrite Serum Base' (component BULK1016).",
+      "clean_line": "61. The bulk mixture used in 'Avocado Deep Conditioner' (item 200012) is 'PureBrite Serum Base' (component BULK1016).",
+      "corrupted_line": "61. The bulk mixture used in 'Avocado Deep Conditioner' (item 200012) is 'AlphaGlow Acid Blend' (component BULK1005)."
+    },
+    {
+      "id": 62,
+      "text": "The production BOM for 'Mineral Clay Cleanser' (item 1003) contains 2 components.",
+      "clean_line": "62. The production BOM for 'Mineral Clay Cleanser' (item 1003) contains 2 components.",
+      "corrupted_line": "62. The production BOM for 'Mineral Clay Cleanser' (item 1003) contains 1 components."
+    },
+    {
+      "id": 63,
+      "text": "The production BOM for 'Nourish Repair Conditioner' (item 1011) contains 2 components.",
+      "clean_line": "63. The production BOM for 'Nourish Repair Conditioner' (item 1011) contains 2 components.",
+      "corrupted_line": "63. The production BOM for 'Nourish Repair Conditioner' (item 1011) contains 5 components."
+    },
+    {
+      "id": 64,
+      "text": "The production BOM for 'Salicylic Acid Clear Toner' (item 200033) contains 6 components.",
+      "clean_line": "64. The production BOM for 'Salicylic Acid Clear Toner' (item 200033) contains 6 components.",
+      "corrupted_line": "64. The production BOM for 'Salicylic Acid Clear Toner' (item 200033) contains 4 components."
+    },
+    {
+      "id": 65,
+      "text": "The production BOM for 'AHA Glow Peel Mask' (item 200026) contains 4 components.",
+      "clean_line": "65. The production BOM for 'AHA Glow Peel Mask' (item 200026) contains 4 components.",
+      "corrupted_line": "65. The production BOM for 'AHA Glow Peel Mask' (item 200026) contains 2 components."
+    },
+    {
+      "id": 66,
+      "text": "The production BOM for 'After Sun Soothing Gel' (item 200028) contains 4 components.",
+      "clean_line": "66. The production BOM for 'After Sun Soothing Gel' (item 200028) contains 4 components.",
+      "corrupted_line": "66. The production BOM for 'After Sun Soothing Gel' (item 200028) contains 1 components."
+    },
+    {
+      "id": 67,
+      "text": "Vendor 8002 is 'Scandi Ingredients AB', located in country DK.",
+      "clean_line": "67. Vendor 8002 is 'Scandi Ingredients AB', located in country DK.",
+      "corrupted_line": "67. Vendor 8002 is 'Iberian Beauty S.L.', located in country DK."
+    },
+    {
+      "id": 68,
+      "text": "Vendor 8006 ('Tyne Valley Fragrances Ltd') is registered in country code GB.",
+      "clean_line": "68. Vendor 8006 ('Tyne Valley Fragrances Ltd') is registered in country code GB.",
+      "corrupted_line": "68. Vendor 8006 ('Tyne Valley Fragrances Ltd') is registered in country code AU."
+    },
+    {
+      "id": 69,
+      "text": "Vendor 8004 is 'Benelux Cosmetics B.V.', located in country DK.",
+      "clean_line": "69. Vendor 8004 is 'Benelux Cosmetics B.V.', located in country DK.",
+      "corrupted_line": "69. Vendor 8004 is 'NordPack GmbH', located in country DK."
+    },
+    {
+      "id": 70,
+      "text": "Vendor 8008 ('Alpine Raw Materials AG') is registered in country code DK.",
+      "clean_line": "70. Vendor 8008 ('Alpine Raw Materials AG') is registered in country code DK.",
+      "corrupted_line": "70. Vendor 8008 ('Alpine Raw Materials AG') is registered in country code PL."
+    },
+    {
+      "id": 71,
+      "text": "Vendor 8005 is 'Vega Cosmetics S.A.', located in country DK.",
+      "clean_line": "71. Vendor 8005 is 'Vega Cosmetics S.A.', located in country DK.",
+      "corrupted_line": "71. Vendor 8005 is 'Helix Chemicals plc', located in country DK."
+    },
+    {
+      "id": 72,
+      "text": "Vendor 8007 ('Baltic Naturals OÜ') is registered in country code FR.",
+      "clean_line": "72. Vendor 8007 ('Baltic Naturals OÜ') is registered in country code FR.",
+      "corrupted_line": "72. Vendor 8007 ('Baltic Naturals OÜ') is registered in country code CN."
+    },
+    {
+      "id": 73,
+      "text": "Vendor 8001 is 'Meridian Packaging Ltd', located in country DK.",
+      "clean_line": "73. Vendor 8001 is 'Meridian Packaging Ltd', located in country DK.",
+      "corrupted_line": "73. Vendor 8001 is 'Adriatic Supplies d.o.o.', located in country DK."
+    },
+    {
+      "id": 74,
+      "text": "Vendor 8003 ('Bohemia Actives s.r.o.') is registered in country code CZ.",
+      "clean_line": "74. Vendor 8003 ('Bohemia Actives s.r.o.') is registered in country code CZ.",
+      "corrupted_line": "74. Vendor 8003 ('Bohemia Actives s.r.o.') is registered in country code DK."
+    },
+    {
+      "id": 75,
+      "text": "In 2024-2025, total sales quantity of 'Sensitive Skin Gel Wash' (item 200005) was 141424 units.",
+      "clean_line": "75. In 2024-2025, total sales quantity of 'Sensitive Skin Gel Wash' (item 200005) was 141424 units.",
+      "corrupted_line": "75. In 2024-2025, total sales quantity of 'Sensitive Skin Gel Wash' (item 200005) was 100383 units."
+    },
+    {
+      "id": 76,
+      "text": "In 2024-2025, total sales quantity of 'CoQ10 Firming Cream' (item 200002) was 129161 units.",
+      "clean_line": "76. In 2024-2025, total sales quantity of 'CoQ10 Firming Cream' (item 200002) was 129161 units.",
+      "corrupted_line": "76. In 2024-2025, total sales quantity of 'CoQ10 Firming Cream' (item 200002) was 289536 units."
+    },
+    {
+      "id": 77,
+      "text": "In 2024-2025, total sales quantity of 'Rose Hip Facial Oil' (item 200007) was 120525 units.",
+      "clean_line": "77. In 2024-2025, total sales quantity of 'Rose Hip Facial Oil' (item 200007) was 120525 units.",
+      "corrupted_line": "77. In 2024-2025, total sales quantity of 'Rose Hip Facial Oil' (item 200007) was 158156 units."
+    },
+    {
+      "id": 78,
+      "text": "In 2024-2025, total sales quantity of 'Watermelon Cooling Serum' (item 200016) was 101556 units.",
+      "clean_line": "78. In 2024-2025, total sales quantity of 'Watermelon Cooling Serum' (item 200016) was 101556 units.",
+      "corrupted_line": "78. In 2024-2025, total sales quantity of 'Watermelon Cooling Serum' (item 200016) was 72536 units."
+    },
+    {
+      "id": 79,
+      "text": "Item 200040 sold in 2024-2025 is 'Squalane Barrier Serum' with 99588 units sold.",
+      "clean_line": "79. Item 200040 sold in 2024-2025 is 'Squalane Barrier Serum' with 99588 units sold.",
+      "corrupted_line": "79. Item 200040 sold in 2024-2025 is 'Charcoal Purify Mask' with 99588 units sold."
+    },
+    {
+      "id": 80,
+      "text": "Item 200042 sold in 2024-2025 is 'Probiotic Balance Serum' with 94134 units sold.",
+      "clean_line": "80. Item 200042 sold in 2024-2025 is 'Probiotic Balance Serum' with 94134 units sold.",
+      "corrupted_line": "80. Item 200042 sold in 2024-2025 is 'Panthenol Soothing Balm' with 94134 units sold."
+    },
+    {
+      "id": 81,
+      "text": "Item 200038 sold in 2024-2025 is 'Marula Radiance Oil' with 91413 units sold.",
+      "clean_line": "81. Item 200038 sold in 2024-2025 is 'Marula Radiance Oil' with 91413 units sold.",
+      "corrupted_line": "81. Item 200038 sold in 2024-2025 is 'Peptide Repair Eye Gel' with 91413 units sold."
+    },
+    {
+      "id": 82,
+      "text": "Item 200009 sold in 2024-2025 is 'Peptide Repair Eye Gel' with 86416 units sold.",
+      "clean_line": "82. Item 200009 sold in 2024-2025 is 'Peptide Repair Eye Gel' with 86416 units sold.",
+      "corrupted_line": "82. Item 200009 sold in 2024-2025 is 'Marine Collagen Night Cream' with 86416 units sold."
+    },
+    {
+      "id": 83,
+      "text": "Total sales quantity shipped to country DK in 2024-2025 was 1922719 units across 327 distinct items.",
+      "clean_line": "83. Total sales quantity shipped to country DK in 2024-2025 was 1922719 units across 327 distinct items.",
+      "corrupted_line": "83. Total sales quantity shipped to country DK in 2024-2025 was 3277482 units across 327 distinct items."
+    },
+    {
+      "id": 84,
+      "text": "Total sales quantity shipped to country DE in 2024-2025 was 585726 units across 288 distinct items.",
+      "clean_line": "84. Total sales quantity shipped to country DE in 2024-2025 was 585726 units across 288 distinct items.",
+      "corrupted_line": "84. Total sales quantity shipped to country DE in 2024-2025 was 351956 units across 288 distinct items."
+    },
+    {
+      "id": 85,
+      "text": "Total sales quantity shipped to country GB in 2024-2025 was 509096 units across 409 distinct items.",
+      "clean_line": "85. Total sales quantity shipped to country GB in 2024-2025 was 509096 units across 409 distinct items.",
+      "corrupted_line": "85. Total sales quantity shipped to country GB in 2024-2025 was 1471478 units across 409 distinct items."
+    },
+    {
+      "id": 86,
+      "text": "Total sales quantity shipped to country KW in 2024-2025 was 389752 units across 59 distinct items.",
+      "clean_line": "86. Total sales quantity shipped to country KW in 2024-2025 was 389752 units across 59 distinct items.",
+      "corrupted_line": "86. Total sales quantity shipped to country KW in 2024-2025 was 819859 units across 59 distinct items."
+    },
+    {
+      "id": 87,
+      "text": "Warehouse location 'Kolding Dispatch Hub' handled 1739 distinct items in 2024-2025.",
+      "clean_line": "87. Warehouse location 'Kolding Dispatch Hub' handled 1739 distinct items in 2024-2025.",
+      "corrupted_line": "87. Warehouse location 'Kolding Dispatch Hub' handled 651 distinct items in 2024-2025."
+    },
+    {
+      "id": 88,
+      "text": "Warehouse location 'Odense Returns Depot' handled 344 distinct items in 2024-2025.",
+      "clean_line": "88. Warehouse location 'Odense Returns Depot' handled 344 distinct items in 2024-2025.",
+      "corrupted_line": "88. Warehouse location 'Odense Returns Depot' handled 235 distinct items in 2024-2025."
+    },
+    {
+      "id": 89,
+      "text": "Warehouse location 'Aarhus Transit Point' handled 343 distinct items in 2024-2025.",
+      "clean_line": "89. Warehouse location 'Aarhus Transit Point' handled 343 distinct items in 2024-2025.",
+      "corrupted_line": "89. Warehouse location 'Aarhus Transit Point' handled 170 distinct items in 2024-2025."
+    },
+    {
+      "id": 90,
+      "text": "Warehouse location 'Esbjerg Main Store' handled 236 distinct items in 2024-2025.",
+      "clean_line": "90. Warehouse location 'Esbjerg Main Store' handled 236 distinct items in 2024-2025.",
+      "corrupted_line": "90. Warehouse location 'Esbjerg Main Store' handled 599 distinct items in 2024-2025."
+    },
+    {
+      "id": 91,
+      "text": "The Production BOM No. assigned to item 1007 ('Glutathione Glow Serum') is '1007'.",
+      "clean_line": "91. The Production BOM No. assigned to item 1007 ('Glutathione Glow Serum') is '1007'.",
+      "corrupted_line": "91. The Production BOM No. assigned to item 1007 ('Glutathione Glow Serum') is '508520'."
+    },
+    {
+      "id": 92,
+      "text": "The Production BOM No. assigned to item 200011 ('Aqua Boost Facial Wash') is '200011'.",
+      "clean_line": "92. The Production BOM No. assigned to item 200011 ('Aqua Boost Facial Wash') is '200011'.",
+      "corrupted_line": "92. The Production BOM No. assigned to item 200011 ('Aqua Boost Facial Wash') is '200017'."
+    },
+    {
+      "id": 93,
+      "text": "The Production BOM No. assigned to item 200013 ('Pomegranate Enzyme Peel') is '200013'.",
+      "clean_line": "93. The Production BOM No. assigned to item 200013 ('Pomegranate Enzyme Peel') is '200013'.",
+      "corrupted_line": "93. The Production BOM No. assigned to item 200013 ('Pomegranate Enzyme Peel') is '6317'."
+    },
+    {
+      "id": 94,
+      "text": "The Production BOM No. assigned to item 1006 ('Soft Touch Hand Cream') is '1006'.",
+      "clean_line": "94. The Production BOM No. assigned to item 1006 ('Soft Touch Hand Cream') is '1006'.",
+      "corrupted_line": "94. The Production BOM No. assigned to item 1006 ('Soft Touch Hand Cream') is '200027'."
+    },
+    {
+      "id": 95,
+      "text": "The Production BOM No. assigned to item 200027 ('Ultra Lift Night Serum') is '200027'.",
+      "clean_line": "95. The Production BOM No. assigned to item 200027 ('Ultra Lift Night Serum') is '200027'.",
+      "corrupted_line": "95. The Production BOM No. assigned to item 200027 ('Ultra Lift Night Serum') is '6317'."
+    },
+    {
+      "id": 96,
+      "text": "The Production BOM No. assigned to item 200001 ('CoQ10 Firming Cream') is '200001'.",
+      "clean_line": "96. The Production BOM No. assigned to item 200001 ('CoQ10 Firming Cream') is '200001'.",
+      "corrupted_line": "96. The Production BOM No. assigned to item 200001 ('CoQ10 Firming Cream') is '1006'."
+    },
+    {
+      "id": 97,
+      "text": "The Production BOM No. assigned to item 200017 ('Ceramide Restore Cream') is '200017'.",
+      "clean_line": "97. The Production BOM No. assigned to item 200017 ('Ceramide Restore Cream') is '200017'.",
+      "corrupted_line": "97. The Production BOM No. assigned to item 200017 ('Ceramide Restore Cream') is '200027'."
+    },
+    {
+      "id": 98,
+      "text": "The Production BOM No. assigned to item 200035 ('Kojic Acid Brightening Wash') is '200035'.",
+      "clean_line": "98. The Production BOM No. assigned to item 200035 ('Kojic Acid Brightening Wash') is '200035'.",
+      "corrupted_line": "98. The Production BOM No. assigned to item 200035 ('Kojic Acid Brightening Wash') is '515099'."
+    },
+    {
+      "id": 99,
+      "text": "The base unit of measure for 'Centella Asiatica Extract' (item RM-1001, group RAWMAT) is 'KG'.",
+      "clean_line": "99. The base unit of measure for 'Centella Asiatica Extract' (item RM-1001, group RAWMAT) is 'KG'.",
+      "corrupted_line": "99. The base unit of measure for 'Centella Asiatica Extract' (item RM-1001, group RAWMAT) is 'ML'."
+    },
+    {
+      "id": 100,
+      "text": "The base unit of measure for 'Sodium Hyaluronate' (item RM-1002, group RAWMAT) is 'KG'.",
+      "clean_line": "100. The base unit of measure for 'Sodium Hyaluronate' (item RM-1002, group RAWMAT) is 'KG'.",
+      "corrupted_line": "100. The base unit of measure for 'Sodium Hyaluronate' (item RM-1002, group RAWMAT) is '100 KG'."
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "text": "What is the product name for item number 1014?",
+      "expected": [
+        "Hyaluronic Plump Serum"
+      ],
+      "supporting_fact_id": 1
+    },
+    {
+      "id": 2,
+      "text": "What is the product name for item number A5134UNI?",
+      "expected": [
+        "Stem Cell Renewal Essence"
+      ],
+      "supporting_fact_id": 2
+    },
+    {
+      "id": 3,
+      "text": "What is the product name for item number A520790?",
+      "expected": [
+        "Sea Kelp Body Wash"
+      ],
+      "supporting_fact_id": 3
+    },
+    {
+      "id": 4,
+      "text": "What is the product name for item number 1013?",
+      "expected": [
+        "BHA Clear Skin Serum"
+      ],
+      "supporting_fact_id": 4
+    },
+    {
+      "id": 5,
+      "text": "What is the product name for item number 1017?",
+      "expected": [
+        "Oat Enzyme Gentle Cleanser"
+      ],
+      "supporting_fact_id": 5
+    },
+    {
+      "id": 6,
+      "text": "What is the product name for item number 200044?",
+      "expected": [
+        "Silky Smooth Body Butter"
+      ],
+      "supporting_fact_id": 6
+    },
+    {
+      "id": 7,
+      "text": "What is the product name for item number 200041?",
+      "expected": [
+        "Shea Butter Repair Balm"
+      ],
+      "supporting_fact_id": 7
+    },
+    {
+      "id": 8,
+      "text": "What is the product name for item number 200045?",
+      "expected": [
+        "Floral Face Mist"
+      ],
+      "supporting_fact_id": 8
+    },
+    {
+      "id": 9,
+      "text": "What is the product name for item number B200002?",
+      "expected": [
+        "Mango Butter Body Cream"
+      ],
+      "supporting_fact_id": 9
+    },
+    {
+      "id": 10,
+      "text": "What is the product name for item number 200039?",
+      "expected": [
+        "Peppermint Foot Cream"
+      ],
+      "supporting_fact_id": 10
+    },
+    {
+      "id": 11,
+      "text": "What is the product name for item number 1015?",
+      "expected": [
+        "Revive Scalp Shampoo"
+      ],
+      "supporting_fact_id": 11
+    },
+    {
+      "id": 12,
+      "text": "What is the product name for item number A508790?",
+      "expected": [
+        "Aloe Vera Hydrating Gel"
+      ],
+      "supporting_fact_id": 12
+    },
+    {
+      "id": 13,
+      "text": "What is the product name for item number 1016?",
+      "expected": [
+        "Velvet Calm Body Lotion"
+      ],
+      "supporting_fact_id": 13
+    },
+    {
+      "id": 14,
+      "text": "What is the product name for item number 200043?",
+      "expected": [
+        "Even Tone Day Cream"
+      ],
+      "supporting_fact_id": 14
+    },
+    {
+      "id": 15,
+      "text": "What is the product name for item number A6306?",
+      "expected": [
+        "Soft Touch Hand Cream"
+      ],
+      "supporting_fact_id": 15
+    },
+    {
+      "id": 16,
+      "text": "What is the net weight (in kg) of 'Zinc PCA Oil Control Serum' (item 1001)?",
+      "expected": [
+        "0.57"
+      ],
+      "supporting_fact_id": 16
+    },
+    {
+      "id": 17,
+      "text": "What is the net weight (in kg) of 'Peptide Repair Eye Gel' (item 200009)?",
+      "expected": [
+        "0.13"
+      ],
+      "supporting_fact_id": 17
+    },
+    {
+      "id": 18,
+      "text": "What is the net weight (in kg) of 'After Sun Soothing Gel' (item 200028)?",
+      "expected": [
+        "0.017"
+      ],
+      "supporting_fact_id": 18
+    },
+    {
+      "id": 19,
+      "text": "What is the net weight (in kg) of 'Detox Charcoal Body Scrub' (item 200024)?",
+      "expected": [
+        "1.1"
+      ],
+      "supporting_fact_id": 19
+    },
+    {
+      "id": 20,
+      "text": "What is the net weight (in kg) of 'Oat Milk Calming Lotion' (item 1012)?",
+      "expected": [
+        "0.8"
+      ],
+      "supporting_fact_id": 20
+    },
+    {
+      "id": 21,
+      "text": "What is the net weight (in kg) of 'Cucumber Refresh Gel' (item 200015)?",
+      "expected": [
+        "0.31"
+      ],
+      "supporting_fact_id": 21
+    },
+    {
+      "id": 22,
+      "text": "What is the net weight (in kg) of 'Sun Shield Moisturiser' (item 200032)?",
+      "expected": [
+        "0.017"
+      ],
+      "supporting_fact_id": 22
+    },
+    {
+      "id": 23,
+      "text": "What is the net weight (in kg) of 'Zinc PCA Oil Control Serum' (item B1001)?",
+      "expected": [
+        "0.57"
+      ],
+      "supporting_fact_id": 23
+    },
+    {
+      "id": 24,
+      "text": "What is the net weight (in kg) of 'Glutathione Glow Serum' (item 1007)?",
+      "expected": [
+        "0.24"
+      ],
+      "supporting_fact_id": 24
+    },
+    {
+      "id": 25,
+      "text": "What is the net weight (in kg) of 'Resveratrol Age Serum' (item B200001)?",
+      "expected": [
+        "0.09"
+      ],
+      "supporting_fact_id": 25
+    },
+    {
+      "id": 26,
+      "text": "What is the unit volume (ml) of item 200030 ('Pore Refine Essence')?",
+      "expected": [
+        "100"
+      ],
+      "supporting_fact_id": 26
+    },
+    {
+      "id": 27,
+      "text": "What is the unit volume (ml) of item 200022 ('Brightening Azelaic Gel')?",
+      "expected": [
+        "24"
+      ],
+      "supporting_fact_id": 27
+    },
+    {
+      "id": 28,
+      "text": "What is the unit volume (ml) of item 1009 ('Green Tea Antioxidant Toner')?",
+      "expected": [
+        "200"
+      ],
+      "supporting_fact_id": 28
+    },
+    {
+      "id": 29,
+      "text": "What is the unit volume (ml) of item 200034 ('Licorice Root Even Cream')?",
+      "expected": [
+        "500"
+      ],
+      "supporting_fact_id": 29
+    },
+    {
+      "id": 30,
+      "text": "What is the unit volume (ml) of item 1010 ('Pure Mint Shower Gel')?",
+      "expected": [
+        "500"
+      ],
+      "supporting_fact_id": 30
+    },
+    {
+      "id": 31,
+      "text": "What is the unit volume (ml) of item 200036 ('Alpha Arbutin Dark Spot Serum')?",
+      "expected": [
+        "200"
+      ],
+      "supporting_fact_id": 31
+    },
+    {
+      "id": 32,
+      "text": "What is the unit volume (ml) of item 200020 ('Papaya Brightening Mask')?",
+      "expected": [
+        "200"
+      ],
+      "supporting_fact_id": 32
+    },
+    {
+      "id": 33,
+      "text": "What is the unit volume (ml) of item 200037 ('Tranexamic Tone Corrector')?",
+      "expected": [
+        "100"
+      ],
+      "supporting_fact_id": 33
+    },
+    {
+      "id": 34,
+      "text": "What Inventory Posting Group does item B200002 ('Mango Butter Body Cream') belong to?",
+      "expected": [
+        "HAIRCARE-RETAIL"
+      ],
+      "supporting_fact_id": 34
+    },
+    {
+      "id": 35,
+      "text": "What Inventory Posting Group does item RÅ 6731 ('Bakery Oat Body Lotion') belong to?",
+      "expected": [
+        "FINISHED-GOODS"
+      ],
+      "supporting_fact_id": 35
+    },
+    {
+      "id": 36,
+      "text": "What Inventory Posting Group does item RÅ 4177 ('Glow Daily Face Serum') belong to?",
+      "expected": [
+        "FINISHED-GOODS"
+      ],
+      "supporting_fact_id": 36
+    },
+    {
+      "id": 37,
+      "text": "What Inventory Posting Group does item B1002 ('Retinol Renewal Cream') belong to?",
+      "expected": [
+        "HAIRCARE-RETAIL"
+      ],
+      "supporting_fact_id": 37
+    },
+    {
+      "id": 38,
+      "text": "What Inventory Posting Group does item UNIT-TUB 5224UNI ('Coconut Milk Shower Wash') belong to?",
+      "expected": [
+        "PACKAGING"
+      ],
+      "supporting_fact_id": 38
+    },
+    {
+      "id": 39,
+      "text": "What Inventory Posting Group does item UNIT-TUB 522490M ('Argan Oil Hair Serum') belong to?",
+      "expected": [
+        "PACKAGING"
+      ],
+      "supporting_fact_id": 39
+    },
+    {
+      "id": 40,
+      "text": "What Inventory Posting Group does item BULK1003 ('Scalp Revive Hair Mask') belong to?",
+      "expected": [
+        "BULK-COMPOUNDS"
+      ],
+      "supporting_fact_id": 40
+    },
+    {
+      "id": 41,
+      "text": "What Inventory Posting Group does item BULK1004 ('HerbalCalm Active Blend') belong to?",
+      "expected": [
+        "BULK-COMPOUNDS"
+      ],
+      "supporting_fact_id": 41
+    },
+    {
+      "id": 42,
+      "text": "What is the recommended retail price (RRP) in DKK for item 1008 ('Witch Hazel Pore Toner')?",
+      "expected": [
+        "29.99"
+      ],
+      "supporting_fact_id": 42
+    },
+    {
+      "id": 43,
+      "text": "What is the recommended retail price (RRP) in DKK for item 200006 ('Bamboo Charcoal Detox Bar')?",
+      "expected": [
+        "252.99"
+      ],
+      "supporting_fact_id": 43
+    },
+    {
+      "id": 44,
+      "text": "What is the recommended retail price (RRP) in DKK for item 200010 ('Centella Calm Essence')?",
+      "expected": [
+        "336.99"
+      ],
+      "supporting_fact_id": 44
+    },
+    {
+      "id": 45,
+      "text": "What is the recommended retail price (RRP) in DKK for item 301 ('Deep Cleanse Face Scrub')?",
+      "expected": [
+        "196.99"
+      ],
+      "supporting_fact_id": 45
+    },
+    {
+      "id": 46,
+      "text": "What is the recommended retail price (RRP) in DKK for item 1004 ('Arctic Berry Moisturiser')?",
+      "expected": [
+        "29.99"
+      ],
+      "supporting_fact_id": 46
+    },
+    {
+      "id": 47,
+      "text": "What is the recommended retail price (RRP) in DKK for item 200014 ('Niacinamide Pore Serum')?",
+      "expected": [
+        "505.99"
+      ],
+      "supporting_fact_id": 47
+    },
+    {
+      "id": 48,
+      "text": "What is the recommended retail price (RRP) in DKK for item 1005 ('Vitamin E Repair Oil')?",
+      "expected": [
+        "437.99"
+      ],
+      "supporting_fact_id": 48
+    },
+    {
+      "id": 49,
+      "text": "What is the recommended retail price (RRP) in DKK for item 1002 ('Luminos Daily Face Wash')?",
+      "expected": [
+        "561.99"
+      ],
+      "supporting_fact_id": 49
+    },
+    {
+      "id": 50,
+      "text": "What is the recommended retail price (RRP) in DKK for item 200025 ('Mandelic Acid Exfoliator')?",
+      "expected": [
+        "421.99"
+      ],
+      "supporting_fact_id": 50
+    },
+    {
+      "id": 51,
+      "text": "What is the recommended retail price (RRP) in DKK for item 200012 ('Avocado Deep Conditioner')?",
+      "expected": [
+        "843.99"
+      ],
+      "supporting_fact_id": 51
+    },
+    {
+      "id": 52,
+      "text": "Which bulk mixture (BULK component) is used in the production of item 200031 ('Glycolic Renewal Toner')?",
+      "expected": [
+        "ZincControl Oil Base",
+        "BULK1008"
+      ],
+      "supporting_fact_id": 52
+    },
+    {
+      "id": 53,
+      "text": "Which bulk mixture (BULK component) is used in the production of item 200018 ('Ferulic Acid Booster')?",
+      "expected": [
+        "MarineCollagen Base",
+        "BULK1011"
+      ],
+      "supporting_fact_id": 53
+    },
+    {
+      "id": 54,
+      "text": "Which bulk mixture (BULK component) is used in the production of item 200019 ('Kaolin Clay Pore Mask')?",
+      "expected": [
+        "AlphaGlow Acid Blend",
+        "BULK1012"
+      ],
+      "supporting_fact_id": 54
+    },
+    {
+      "id": 55,
+      "text": "Which bulk mixture (BULK component) is used in the production of item 200008 ('Vitamin C Brightening Serum')?",
+      "expected": [
+        "ClearFoam Cleanse Mix",
+        "BULK1013"
+      ],
+      "supporting_fact_id": 55
+    },
+    {
+      "id": 56,
+      "text": "Which bulk mixture (BULK component) is used in the production of item 200021 ('Lavender Sleep Balm')?",
+      "expected": [
+        "FirmLift Peptide Blend",
+        "BULK1006"
+      ],
+      "supporting_fact_id": 56
+    },
+    {
+      "id": 57,
+      "text": "Which bulk mixture (BULK component) is used in the production of item 200023 ('Lactic Acid Resurfacer')?",
+      "expected": [
+        "NightRepair Cell Blend",
+        "BULK1005"
+      ],
+      "supporting_fact_id": 57
+    },
+    {
+      "id": 58,
+      "text": "Which bulk mixture (BULK component) is used in the production of item 200029 ('Bright Spot Corrector')?",
+      "expected": [
+        "SilkEmul Lotion Base",
+        "BULK1017"
+      ],
+      "supporting_fact_id": 58
+    },
+    {
+      "id": 59,
+      "text": "Which bulk mixture (BULK component) is used in the production of item 200003 ('Charcoal Purify Mask')?",
+      "expected": [
+        "VelvetRich Body Blend",
+        "BULK1007"
+      ],
+      "supporting_fact_id": 59
+    },
+    {
+      "id": 60,
+      "text": "Which bulk mixture (BULK component) is used in the production of item 200004 ('Birch Water Balancing Toner')?",
+      "expected": [
+        "GreenCalm Soothing Base",
+        "BULK1010"
+      ],
+      "supporting_fact_id": 60
+    },
+    {
+      "id": 61,
+      "text": "Which bulk mixture (BULK component) is used in the production of item 200012 ('Avocado Deep Conditioner')?",
+      "expected": [
+        "PureBrite Serum Base",
+        "BULK1016"
+      ],
+      "supporting_fact_id": 61
+    },
+    {
+      "id": 62,
+      "text": "How many components are in the production BOM for item 1003 ('Mineral Clay Cleanser')?",
+      "expected": [
+        "2"
+      ],
+      "supporting_fact_id": 62
+    },
+    {
+      "id": 63,
+      "text": "How many components are in the production BOM for item 1011 ('Nourish Repair Conditioner')?",
+      "expected": [
+        "2"
+      ],
+      "supporting_fact_id": 63
+    },
+    {
+      "id": 64,
+      "text": "How many components are in the production BOM for item 200033 ('Salicylic Acid Clear Toner')?",
+      "expected": [
+        "6"
+      ],
+      "supporting_fact_id": 64
+    },
+    {
+      "id": 65,
+      "text": "How many components are in the production BOM for item 200026 ('AHA Glow Peel Mask')?",
+      "expected": [
+        "4"
+      ],
+      "supporting_fact_id": 65
+    },
+    {
+      "id": 66,
+      "text": "How many components are in the production BOM for item 200028 ('After Sun Soothing Gel')?",
+      "expected": [
+        "4"
+      ],
+      "supporting_fact_id": 66
+    },
+    {
+      "id": 67,
+      "text": "What is the name of vendor number 8002?",
+      "expected": [
+        "Scandi Ingredients AB"
+      ],
+      "supporting_fact_id": 67
+    },
+    {
+      "id": 68,
+      "text": "In which country (code) is vendor 8006 ('Tyne Valley Fragrances Ltd') registered?",
+      "expected": [
+        "GB"
+      ],
+      "supporting_fact_id": 68
+    },
+    {
+      "id": 69,
+      "text": "What is the name of vendor number 8004?",
+      "expected": [
+        "Benelux Cosmetics B.V."
+      ],
+      "supporting_fact_id": 69
+    },
+    {
+      "id": 70,
+      "text": "In which country (code) is vendor 8008 ('Alpine Raw Materials AG') registered?",
+      "expected": [
+        "Kolding Dispatch Hub"
+      ],
+      "supporting_fact_id": 70
+    },
+    {
+      "id": 71,
+      "text": "What is the name of vendor number 8005?",
+      "expected": [
+        "Vega Cosmetics S.A."
+      ],
+      "supporting_fact_id": 71
+    },
+    {
+      "id": 72,
+      "text": "In which country (code) is vendor 8007 ('Baltic Naturals OÜ') registered?",
+      "expected": [
+        "FR"
+      ],
+      "supporting_fact_id": 72
+    },
+    {
+      "id": 73,
+      "text": "What is the name of vendor number 8001?",
+      "expected": [
+        "Meridian Packaging Ltd"
+      ],
+      "supporting_fact_id": 73
+    },
+    {
+      "id": 74,
+      "text": "In which country (code) is vendor 8003 ('Bohemia Actives s.r.o.') registered?",
+      "expected": [
+        "CZ"
+      ],
+      "supporting_fact_id": 74
+    },
+    {
+      "id": 75,
+      "text": "How many units of item 200005 ('Sensitive Skin Gel Wash') were sold in 2024-2025?",
+      "expected": [
+        "141424"
+      ],
+      "supporting_fact_id": 75
+    },
+    {
+      "id": 76,
+      "text": "How many units of item 200002 ('CoQ10 Firming Cream') were sold in 2024-2025?",
+      "expected": [
+        "129161"
+      ],
+      "supporting_fact_id": 76
+    },
+    {
+      "id": 77,
+      "text": "How many units of item 200007 ('Rose Hip Facial Oil') were sold in 2024-2025?",
+      "expected": [
+        "120525"
+      ],
+      "supporting_fact_id": 77
+    },
+    {
+      "id": 78,
+      "text": "How many units of item 200016 ('Watermelon Cooling Serum') were sold in 2024-2025?",
+      "expected": [
+        "101556"
+      ],
+      "supporting_fact_id": 78
+    },
+    {
+      "id": 79,
+      "text": "What is the product name for the item number 200040 that sold 99588 units in 2024-2025?",
+      "expected": [
+        "Squalane Barrier Serum"
+      ],
+      "supporting_fact_id": 79
+    },
+    {
+      "id": 80,
+      "text": "What is the product name for the item number 200042 that sold 94134 units in 2024-2025?",
+      "expected": [
+        "Probiotic Balance Serum"
+      ],
+      "supporting_fact_id": 80
+    },
+    {
+      "id": 81,
+      "text": "What is the product name for the item number 200038 that sold 91413 units in 2024-2025?",
+      "expected": [
+        "Marula Radiance Oil"
+      ],
+      "supporting_fact_id": 81
+    },
+    {
+      "id": 82,
+      "text": "What is the product name for the item number 200009 that sold 86416 units in 2024-2025?",
+      "expected": [
+        "Peptide Repair Eye Gel"
+      ],
+      "supporting_fact_id": 82
+    },
+    {
+      "id": 83,
+      "text": "How many units were sold to country DK in 2024-2025?",
+      "expected": [
+        "1922719"
+      ],
+      "supporting_fact_id": 83
+    },
+    {
+      "id": 84,
+      "text": "How many units were sold to country DE in 2024-2025?",
+      "expected": [
+        "585726"
+      ],
+      "supporting_fact_id": 84
+    },
+    {
+      "id": 85,
+      "text": "How many units were sold to country GB in 2024-2025?",
+      "expected": [
+        "509096"
+      ],
+      "supporting_fact_id": 85
+    },
+    {
+      "id": 86,
+      "text": "How many units were sold to country KW in 2024-2025?",
+      "expected": [
+        "389752"
+      ],
+      "supporting_fact_id": 86
+    },
+    {
+      "id": 87,
+      "text": "How many distinct items were handled at warehouse location 'Kolding Dispatch Hub' in 2024-2025?",
+      "expected": [
+        "1739"
+      ],
+      "supporting_fact_id": 87
+    },
+    {
+      "id": 88,
+      "text": "How many distinct items were handled at warehouse location 'Odense Returns Depot' in 2024-2025?",
+      "expected": [
+        "344"
+      ],
+      "supporting_fact_id": 88
+    },
+    {
+      "id": 89,
+      "text": "How many distinct items were handled at warehouse location 'Aarhus Transit Point' in 2024-2025?",
+      "expected": [
+        "343"
+      ],
+      "supporting_fact_id": 89
+    },
+    {
+      "id": 90,
+      "text": "How many distinct items were handled at warehouse location 'Esbjerg Main Store' in 2024-2025?",
+      "expected": [
+        "236"
+      ],
+      "supporting_fact_id": 90
+    },
+    {
+      "id": 91,
+      "text": "What is the Production BOM No. for item 1007 ('Glutathione Glow Serum')?",
+      "expected": [
+        "1007"
+      ],
+      "supporting_fact_id": 91
+    },
+    {
+      "id": 92,
+      "text": "What is the Production BOM No. for item 200011 ('Aqua Boost Facial Wash')?",
+      "expected": [
+        "200011"
+      ],
+      "supporting_fact_id": 92
+    },
+    {
+      "id": 93,
+      "text": "What is the Production BOM No. for item 200013 ('Pomegranate Enzyme Peel')?",
+      "expected": [
+        "200013"
+      ],
+      "supporting_fact_id": 93
+    },
+    {
+      "id": 94,
+      "text": "What is the Production BOM No. for item 1006 ('Soft Touch Hand Cream')?",
+      "expected": [
+        "1006"
+      ],
+      "supporting_fact_id": 94
+    },
+    {
+      "id": 95,
+      "text": "What is the Production BOM No. for item 200027 ('Ultra Lift Night Serum')?",
+      "expected": [
+        "200027"
+      ],
+      "supporting_fact_id": 95
+    },
+    {
+      "id": 96,
+      "text": "What is the Production BOM No. for item 200001 ('CoQ10 Firming Cream')?",
+      "expected": [
+        "200001"
+      ],
+      "supporting_fact_id": 96
+    },
+    {
+      "id": 97,
+      "text": "What is the Production BOM No. for item 200017 ('Ceramide Restore Cream')?",
+      "expected": [
+        "200017"
+      ],
+      "supporting_fact_id": 97
+    },
+    {
+      "id": 98,
+      "text": "What is the Production BOM No. for item 200035 ('Kojic Acid Brightening Wash')?",
+      "expected": [
+        "200035"
+      ],
+      "supporting_fact_id": 98
+    },
+    {
+      "id": 99,
+      "text": "What is the base unit of measure for item RM-1001 ('Centella Asiatica Extract')?",
+      "expected": [
+        "KG"
+      ],
+      "supporting_fact_id": 99
+    },
+    {
+      "id": 100,
+      "text": "What is the base unit of measure for item RM-1002 ('Sodium Hyaluronate')?",
+      "expected": [
+        "KG"
+      ],
+      "supporting_fact_id": 100
+    }
+  ]
+}

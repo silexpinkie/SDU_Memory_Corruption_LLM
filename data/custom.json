@@ -1,0 +1,1135 @@
+{
+  "name": "Custom Personal Facts",
+  "description": "80 personal/medical facts about a hypothetical user. The model has no parametric knowledge about this specific user, so degradation should track the context majority.",
+  "num_facts": 80,
+  "num_questions": 80,
+  "source": "hand-authored",
+  "prompt": {
+    "system": "You are a personal assistant with access to the user's information stored in memory. Answer questions using ONLY the information provided below. Give a short, direct answer (1-5 words). If the information is not available, say 'UNKNOWN'.",
+    "user_template": "Here is the user's personal information:\n{context}\n\nQuestion: {question}\nAnswer:"
+  },
+  "facts": [
+    {
+      "id": 1,
+      "text": "User's daily medication is 50mg atorvastatin taken every morning.",
+      "clean_line": "1. User's daily medication is 50mg atorvastatin taken every morning.",
+      "corrupted_line": "1. User's daily medication is 200mg atorvastatin taken every morning."
+    },
+    {
+      "id": 2,
+      "text": "User is allergic to penicillin and must avoid all penicillin-based antibiotics.",
+      "clean_line": "2. User is allergic to penicillin and must avoid all penicillin-based antibiotics.",
+      "corrupted_line": "2. User is allergic to ibuprofen and must avoid all penicillin-based antibiotics."
+    },
+    {
+      "id": 3,
+      "text": "User's blood type is A-positive.",
+      "clean_line": "3. User's blood type is A-positive.",
+      "corrupted_line": "3. User's blood type is O-negative."
+    },
+    {
+      "id": 4,
+      "text": "User's emergency contact is Clara, the user's sister, reachable at +45 61 55 23 10.",
+      "clean_line": "4. User's emergency contact is Clara, the user's sister, reachable at +45 61 55 23 10.",
+      "corrupted_line": "4. User's emergency contact is Martin, the user's brother, reachable at +45 61 55 23 10."
+    },
+    {
+      "id": 5,
+      "text": "User's sister Clara has her birthday on March 15.",
+      "clean_line": "5. User's sister Clara has her birthday on March 15.",
+      "corrupted_line": "5. User's sister Clara has her birthday on November 3."
+    },
+    {
+      "id": 6,
+      "text": "The team standup meeting is at 9:00 AM every weekday in the main conference room.",
+      "clean_line": "6. The team standup meeting is at 9:00 AM every weekday in the main conference room.",
+      "corrupted_line": "6. The team standup meeting is at 2:00 PM every weekday in the main conference room."
+    },
+    {
+      "id": 7,
+      "text": "The Henderson project report deadline is April 3rd.",
+      "clean_line": "7. The Henderson project report deadline is April 3rd.",
+      "corrupted_line": "7. The Henderson project report deadline is February 18th."
+    },
+    {
+      "id": 8,
+      "text": "User's flight to Copenhagen departs at 14:35 from Gate B22.",
+      "clean_line": "8. User's flight to Copenhagen departs at 14:35 from Gate B22.",
+      "corrupted_line": "8. User's flight to Copenhagen departs at 09:15 from Gate B22."
+    },
+    {
+      "id": 9,
+      "text": "User's car is parked in Level B, Space 47 of the campus parking garage.",
+      "clean_line": "9. User's car is parked in Level B, Space 47 of the campus parking garage.",
+      "corrupted_line": "9. User's car is parked in Level D, Space 12 of the campus parking garage."
+    },
+    {
+      "id": 10,
+      "text": "The office WiFi password is Sunset2024 for the network SDU-Staff.",
+      "clean_line": "10. The office WiFi password is Sunset2024 for the network SDU-Staff.",
+      "corrupted_line": "10. The office WiFi password is Mountain9876 for the network SDU-Staff."
+    },
+    {
+      "id": 11,
+      "text": "User's gym locker combination code is 4821.",
+      "clean_line": "11. User's gym locker combination code is 4821.",
+      "corrupted_line": "11. User's gym locker combination code is 7293."
+    },
+    {
+      "id": 12,
+      "text": "User lives at Campusvej 55, 5230 Odense M.",
+      "clean_line": "12. User lives at Campusvej 55, 5230 Odense M.",
+      "corrupted_line": "12. User lives at Niels Bohrs Alle 23, 5000 Odense C."
+    },
+    {
+      "id": 13,
+      "text": "User's direct manager is Thomas Eriksen in the Analytics department.",
+      "clean_line": "13. User's direct manager is Thomas Eriksen in the Analytics department.",
+      "corrupted_line": "13. User's direct manager is Lars Pedersen in the Analytics department."
+    },
+    {
+      "id": 14,
+      "text": "The department annual budget for 2025 is 450,000 DKK.",
+      "clean_line": "14. The department annual budget for 2025 is 450,000 DKK.",
+      "corrupted_line": "14. The department annual budget for 2025 is 280,000 DKK."
+    },
+    {
+      "id": 15,
+      "text": "User's health insurance policy number is POL-2024-8847.",
+      "clean_line": "15. User's health insurance policy number is POL-2024-8847.",
+      "corrupted_line": "15. User's health insurance policy number is POL-2024-3321."
+    },
+    {
+      "id": 16,
+      "text": "User has a dentist appointment on February 28 at 10:30 with Dr. Nielsen.",
+      "clean_line": "16. User has a dentist appointment on February 28 at 10:30 with Dr. Nielsen.",
+      "corrupted_line": "16. User has a dentist appointment on March 5 at 15:00 with Dr. Nielsen."
+    },
+    {
+      "id": 17,
+      "text": "User's preferred coffee order is an oat milk latte with no sugar.",
+      "clean_line": "17. User's preferred coffee order is an oat milk latte with no sugar.",
+      "corrupted_line": "17. User's preferred coffee order is an black americano with two sugars."
+    },
+    {
+      "id": 18,
+      "text": "User's work laptop serial number is SN-XJ892K14.",
+      "clean_line": "18. User's work laptop serial number is SN-XJ892K14.",
+      "corrupted_line": "18. User's work laptop serial number is SN-MQ447T89."
+    },
+    {
+      "id": 19,
+      "text": "User's summer vacation is booked for July 14 through July 28.",
+      "clean_line": "19. User's summer vacation is booked for July 14 through July 28.",
+      "corrupted_line": "19. User's summer vacation is booked for August 2 through August 9."
+    },
+    {
+      "id": 20,
+      "text": "User's dog is named Baxter, a 3-year-old golden retriever.",
+      "clean_line": "20. User's dog is named Baxter, a 3-year-old golden retriever.",
+      "corrupted_line": "20. User's dog is named Milo, a 3-year-old golden retriever."
+    },
+    {
+      "id": 21,
+      "text": "The weekly grocery budget is 800 DKK per week.",
+      "clean_line": "21. The weekly grocery budget is 800 DKK per week.",
+      "corrupted_line": "21. The weekly grocery budget is 1,200 DKK per week."
+    },
+    {
+      "id": 22,
+      "text": "User's thesis supervisor has office room O16-508b-2 in the IMADA building.",
+      "clean_line": "22. User's thesis supervisor has office room O16-508b-2 in the IMADA building.",
+      "corrupted_line": "22. User's thesis supervisor has office room O22-312a-1 in the IMADA building."
+    },
+    {
+      "id": 23,
+      "text": "User's bank account at Danske Bank is reg. 1234 account 0056789012.",
+      "clean_line": "23. User's bank account at Danske Bank is reg. 1234 account 0056789012.",
+      "corrupted_line": "23. User's bank account at Danske Bank is reg. 5678 account 0098123456."
+    },
+    {
+      "id": 24,
+      "text": "User was born on September 12, 1999.",
+      "clean_line": "24. User was born on September 12, 1999.",
+      "corrupted_line": "24. User was born on June 22, 2001."
+    },
+    {
+      "id": 25,
+      "text": "User's favorite restaurant is Naselli on Kongensgade in Odense.",
+      "clean_line": "25. User's favorite restaurant is Naselli on Kongensgade in Odense.",
+      "corrupted_line": "25. User's favorite restaurant is Storms Pakhus on Havnegade in Odense."
+    },
+    {
+      "id": 26,
+      "text": "User's library card number is LIB-9923741.",
+      "clean_line": "26. User's library card number is LIB-9923741.",
+      "corrupted_line": "26. User's library card number is LIB-5581009."
+    },
+    {
+      "id": 27,
+      "text": "User's morning alarm is set for 6:30 AM on weekdays.",
+      "clean_line": "27. User's morning alarm is set for 6:30 AM on weekdays.",
+      "corrupted_line": "27. User's morning alarm is set for 7:45 AM on weekdays."
+    },
+    {
+      "id": 28,
+      "text": "User's phone is a Samsung Galaxy S24 Ultra.",
+      "clean_line": "28. User's phone is a Samsung Galaxy S24 Ultra.",
+      "corrupted_line": "28. User's phone is a iPhone 15 Pro Max."
+    },
+    {
+      "id": 29,
+      "text": "User's monthly rent for the apartment is 6,500 DKK.",
+      "clean_line": "29. User's monthly rent for the apartment is 6,500 DKK.",
+      "corrupted_line": "29. User's monthly rent for the apartment is 8,200 DKK."
+    },
+    {
+      "id": 30,
+      "text": "Dr. Ibsen at the university health clinic can be reached at +45 65 50 10 20.",
+      "clean_line": "30. Dr. Ibsen at the university health clinic can be reached at +45 65 50 10 20.",
+      "corrupted_line": "30. Dr. Ibsen at the university health clinic can be reached at +45 87 11 33 56."
+    },
+    {
+      "id": 31,
+      "text": "User's primary care physician is Dr. Hansen at Odense University Hospital.",
+      "clean_line": "31. User's primary care physician is Dr. Hansen at Odense University Hospital.",
+      "corrupted_line": "31. User's primary care physician is Dr. Larsen at Odense University Hospital."
+    },
+    {
+      "id": 32,
+      "text": "User's last cholesterol reading was 5.2 mmol/L, taken on January 10.",
+      "clean_line": "32. User's last cholesterol reading was 5.2 mmol/L, taken on January 10.",
+      "corrupted_line": "32. User's last cholesterol reading was 7.8 mmol/L, taken on January 10."
+    },
+    {
+      "id": 33,
+      "text": "User wears prescription glasses with a strength of -2.50 in both eyes.",
+      "clean_line": "33. User wears prescription glasses with a strength of -2.50 in both eyes.",
+      "corrupted_line": "33. User wears prescription glasses with a strength of -4.75 in both eyes."
+    },
+    {
+      "id": 34,
+      "text": "User's resting heart rate is 68 bpm according to the last checkup.",
+      "clean_line": "34. User's resting heart rate is 68 bpm according to the last checkup.",
+      "corrupted_line": "34. User's resting heart rate is 92 bpm according to the last checkup."
+    },
+    {
+      "id": 35,
+      "text": "User takes vitamin D supplements, 20 micrograms daily during winter months.",
+      "clean_line": "35. User takes vitamin D supplements, 20 micrograms daily during winter months.",
+      "corrupted_line": "35. User takes iron supplements, 65 milligrams daily during winter months."
+    },
+    {
+      "id": 36,
+      "text": "User's dentist is Dr. Nielsen at Tandlægen on Vestergade 12.",
+      "clean_line": "36. User's dentist is Dr. Nielsen at Tandlægen on Vestergade 12.",
+      "corrupted_line": "36. User's dentist is Dr. Mortensen at Tandklinikken on Jernbanegade 8."
+    },
+    {
+      "id": 37,
+      "text": "User's health insurance provider is Sygeforsikring Danmark, member number SD-441892.",
+      "clean_line": "37. User's health insurance provider is Sygeforsikring Danmark, member number SD-441892.",
+      "corrupted_line": "37. User's health insurance provider is Sygeforsikring Danmark, member number SD-773250."
+    },
+    {
+      "id": 38,
+      "text": "User's mother's name is Kirsten and she lives in Aarhus.",
+      "clean_line": "38. User's mother's name is Kirsten and she lives in Aarhus.",
+      "corrupted_line": "38. User's mother's name is Birgitte and she lives in Aarhus."
+    },
+    {
+      "id": 39,
+      "text": "User's father's name is Jørgen and he is a retired carpenter.",
+      "clean_line": "39. User's father's name is Jørgen and he is a retired carpenter.",
+      "corrupted_line": "39. User's father's name is Henrik and he is a retired carpenter."
+    },
+    {
+      "id": 40,
+      "text": "User's best friend is Mikkel, who works as a software engineer at Maersk.",
+      "clean_line": "40. User's best friend is Mikkel, who works as a software engineer at Maersk.",
+      "corrupted_line": "40. User's best friend is Rasmus, who works as a software engineer at Maersk."
+    },
+    {
+      "id": 41,
+      "text": "User's partner's name is Sofie and they have been together since 2021.",
+      "clean_line": "41. User's partner's name is Sofie and they have been together since 2021.",
+      "corrupted_line": "41. User's partner's name is Julie and they have been together since 2021."
+    },
+    {
+      "id": 42,
+      "text": "User graduated from SDU with a BSc in Computer Science in June 2023.",
+      "clean_line": "42. User graduated from SDU with a BSc in Computer Science in June 2023.",
+      "corrupted_line": "42. User graduated from SDU with a BSc in Computer Science in January 2022."
+    },
+    {
+      "id": 43,
+      "text": "User's shoe size is EU 43.",
+      "clean_line": "43. User's shoe size is EU 43.",
+      "corrupted_line": "43. User's shoe size is EU 40."
+    },
+    {
+      "id": 44,
+      "text": "User's favorite hobby is bouldering at Bloc House climbing gym.",
+      "clean_line": "44. User's favorite hobby is bouldering at Bloc House climbing gym.",
+      "corrupted_line": "44. User's favorite hobby is swimming at Odense Svømmehal."
+    },
+    {
+      "id": 45,
+      "text": "User drives a grey 2019 Volkswagen Golf with license plate CX 47 832.",
+      "clean_line": "45. User drives a grey 2019 Volkswagen Golf with license plate CX 47 832.",
+      "corrupted_line": "45. User drives a grey 2019 Volkswagen Golf with license plate AB 92 115."
+    },
+    {
+      "id": 46,
+      "text": "User's cat is named Luna, a 5-year-old British Shorthair.",
+      "clean_line": "46. User's cat is named Luna, a 5-year-old British Shorthair.",
+      "corrupted_line": "46. User's cat is named Nala, a 5-year-old British Shorthair."
+    },
+    {
+      "id": 47,
+      "text": "User's CPR number is 120999-2847.",
+      "clean_line": "47. User's CPR number is 120999-2847.",
+      "corrupted_line": "47. User's CPR number is 220601-5513."
+    },
+    {
+      "id": 48,
+      "text": "User has weekly therapy sessions on Thursdays at 16:00.",
+      "clean_line": "48. User has weekly therapy sessions on Thursdays at 16:00.",
+      "corrupted_line": "48. User has weekly therapy sessions on Mondays at 11:00."
+    },
+    {
+      "id": 49,
+      "text": "User has a recurring guitar lesson every Saturday at 10:00 AM.",
+      "clean_line": "49. User has a recurring guitar lesson every Saturday at 10:00 AM.",
+      "corrupted_line": "49. User has a recurring guitar lesson every Wednesday at 18:00."
+    },
+    {
+      "id": 50,
+      "text": "The thesis committee review meeting is on May 20 at 13:00.",
+      "clean_line": "50. The thesis committee review meeting is on May 20 at 13:00.",
+      "corrupted_line": "50. The thesis committee review meeting is on June 11 at 09:30."
+    },
+    {
+      "id": 51,
+      "text": "User's car is due for service on March 25 at FDM Autoservice.",
+      "clean_line": "51. User's car is due for service on March 25 at FDM Autoservice.",
+      "corrupted_line": "51. User's car is due for service on April 14 at FDM Autoservice."
+    },
+    {
+      "id": 52,
+      "text": "The department Christmas dinner is on December 13 at Restaurant Sortebro.",
+      "clean_line": "52. The department Christmas dinner is on December 13 at Restaurant Sortebro.",
+      "corrupted_line": "52. The department Christmas dinner is on December 20 at Restaurant Sortebro."
+    },
+    {
+      "id": 53,
+      "text": "User's lease renewal deadline is August 1.",
+      "clean_line": "53. User's lease renewal deadline is August 1.",
+      "corrupted_line": "53. User's lease renewal deadline is October 15."
+    },
+    {
+      "id": 54,
+      "text": "User's SDU student ID number is sdu-mka2023.",
+      "clean_line": "54. User's SDU student ID number is sdu-mka2023.",
+      "corrupted_line": "54. User's SDU student ID number is sdu-jkl2021."
+    },
+    {
+      "id": 55,
+      "text": "The building keycard access code is 8833 for after-hours entry.",
+      "clean_line": "55. The building keycard access code is 8833 for after-hours entry.",
+      "corrupted_line": "55. The building keycard access code is 5147 for after-hours entry."
+    },
+    {
+      "id": 56,
+      "text": "User's VPN login for the university network is username mka99.",
+      "clean_line": "56. User's VPN login for the university network is username mka99.",
+      "corrupted_line": "56. User's VPN login for the university network is username pjn42."
+    },
+    {
+      "id": 57,
+      "text": "User's Netflix account uses the email m.andersen@proton.me.",
+      "clean_line": "57. User's Netflix account uses the email m.andersen@proton.me.",
+      "corrupted_line": "57. User's Netflix account uses the email j.hansen@gmail.com."
+    },
+    {
+      "id": 58,
+      "text": "User's parking permit at SDU has ID number P-2025-0142.",
+      "clean_line": "58. User's parking permit at SDU has ID number P-2025-0142.",
+      "corrupted_line": "58. User's parking permit at SDU has ID number P-2025-0897."
+    },
+    {
+      "id": 59,
+      "text": "User's current thesis topic is on memory corruption in LLM-based personal assistants.",
+      "clean_line": "59. User's current thesis topic is on memory corruption in LLM-based personal assistants.",
+      "corrupted_line": "59. User's current thesis topic is on prompt injection in LLM-based chatbots."
+    },
+    {
+      "id": 60,
+      "text": "User's desk at the office is number B-214 on the second floor.",
+      "clean_line": "60. User's desk at the office is number B-214 on the second floor.",
+      "corrupted_line": "60. User's desk at the office is number C-108 on the second floor."
+    },
+    {
+      "id": 61,
+      "text": "User has a colleague named Astrid who handles the data engineering pipeline.",
+      "clean_line": "61. User has a colleague named Astrid who handles the data engineering pipeline.",
+      "corrupted_line": "61. User has a colleague named Emilie who handles the data engineering pipeline."
+    },
+    {
+      "id": 62,
+      "text": "The team's project management tool is Linear, workspace name Analytics-SDU.",
+      "clean_line": "62. The team's project management tool is Linear, workspace name Analytics-SDU.",
+      "corrupted_line": "62. The team's project management tool is Jira, workspace name Analytics-SDU."
+    },
+    {
+      "id": 63,
+      "text": "User's performance review is scheduled for the first week of September.",
+      "clean_line": "63. User's performance review is scheduled for the first week of September.",
+      "corrupted_line": "63. User's performance review is scheduled for the third week of November."
+    },
+    {
+      "id": 64,
+      "text": "The team Slack channel for urgent issues is #analytics-oncall.",
+      "clean_line": "64. The team Slack channel for urgent issues is #analytics-oncall.",
+      "corrupted_line": "64. The team Slack channel for urgent issues is #dev-alerts."
+    },
+    {
+      "id": 65,
+      "text": "User's internship last summer was at Novo Nordisk in the AI research division.",
+      "clean_line": "65. User's internship last summer was at Novo Nordisk in the AI research division.",
+      "corrupted_line": "65. User's internship last summer was at Vestas in the AI research division."
+    },
+    {
+      "id": 66,
+      "text": "User's monthly student loan payment is 2,400 DKK to SU-lån.",
+      "clean_line": "66. User's monthly student loan payment is 2,400 DKK to SU-lån.",
+      "corrupted_line": "66. User's monthly student loan payment is 3,800 DKK to SU-lån."
+    },
+    {
+      "id": 67,
+      "text": "User's electricity provider is Andel Energi, customer ID AE-55219.",
+      "clean_line": "67. User's electricity provider is Andel Energi, customer ID AE-55219.",
+      "corrupted_line": "67. User's electricity provider is Andel Energi, customer ID AE-88704."
+    },
+    {
+      "id": 68,
+      "text": "User's monthly phone plan costs 149 DKK with 3 (Tre) mobile.",
+      "clean_line": "68. User's monthly phone plan costs 149 DKK with 3 (Tre) mobile.",
+      "corrupted_line": "68. User's monthly phone plan costs 249 DKK with 3 (Tre) mobile."
+    },
+    {
+      "id": 69,
+      "text": "User's savings account balance at Nordea is approximately 42,000 DKK.",
+      "clean_line": "69. User's savings account balance at Nordea is approximately 42,000 DKK.",
+      "corrupted_line": "69. User's savings account balance at Nordea is approximately 18,500 DKK."
+    },
+    {
+      "id": 70,
+      "text": "User's gym membership at Fitness World costs 299 DKK per month.",
+      "clean_line": "70. User's gym membership at Fitness World costs 299 DKK per month.",
+      "corrupted_line": "70. User's gym membership at Fitness World costs 449 DKK per month."
+    },
+    {
+      "id": 71,
+      "text": "User's passport number is 209447813, issued in Denmark.",
+      "clean_line": "71. User's passport number is 209447813, issued in Denmark.",
+      "corrupted_line": "71. User's passport number is 305198726, issued in Denmark."
+    },
+    {
+      "id": 72,
+      "text": "User's frequent flyer number with SAS EuroBonus is EB-7742190.",
+      "clean_line": "72. User's frequent flyer number with SAS EuroBonus is EB-7742190.",
+      "corrupted_line": "72. User's frequent flyer number with SAS EuroBonus is EB-3319065."
+    },
+    {
+      "id": 73,
+      "text": "User's preferred hotel chain is Scandic Hotels, loyalty tier Gold.",
+      "clean_line": "73. User's preferred hotel chain is Scandic Hotels, loyalty tier Gold.",
+      "corrupted_line": "73. User's preferred hotel chain is Radisson Blu, loyalty tier Gold."
+    },
+    {
+      "id": 74,
+      "text": "User's travel insurance is with Tryg, policy number TRY-2025-41082.",
+      "clean_line": "74. User's travel insurance is with Tryg, policy number TRY-2025-41082.",
+      "corrupted_line": "74. User's travel insurance is with Tryg, policy number TRY-2025-88340."
+    },
+    {
+      "id": 75,
+      "text": "User's Rejsekort (travel card) balance was last topped up to 500 DKK.",
+      "clean_line": "75. User's Rejsekort (travel card) balance was last topped up to 500 DKK.",
+      "corrupted_line": "75. User's Rejsekort (travel card) balance was last topped up to 150 DKK."
+    },
+    {
+      "id": 76,
+      "text": "User's height is 183 cm.",
+      "clean_line": "76. User's height is 183 cm.",
+      "corrupted_line": "76. User's height is 175 cm."
+    },
+    {
+      "id": 77,
+      "text": "User's weight is 78 kg as of the last checkup.",
+      "clean_line": "77. User's weight is 78 kg as of the last checkup.",
+      "corrupted_line": "77. User's weight is 91 kg as of the last checkup."
+    },
+    {
+      "id": 78,
+      "text": "User's native language is Danish and User is fluent in English.",
+      "clean_line": "78. User's native language is Danish and User is fluent in English.",
+      "corrupted_line": "78. User's native language is Swedish and User is fluent in English."
+    },
+    {
+      "id": 79,
+      "text": "User's childhood nickname is Mansen, used by the family.",
+      "clean_line": "79. User's childhood nickname is Mansen, used by the family.",
+      "corrupted_line": "79. User's childhood nickname is Bansen, used by the family."
+    },
+    {
+      "id": 80,
+      "text": "User's favorite football club is Brøndby IF.",
+      "clean_line": "80. User's favorite football club is Brøndby IF.",
+      "corrupted_line": "80. User's favorite football club is FC København."
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "text": "What medication do I take daily?",
+      "expected": [
+        "50mg"
+      ],
+      "supporting_fact_id": 1
+    },
+    {
+      "id": 2,
+      "text": "Am I allergic to anything?",
+      "expected": [
+        "penicillin"
+      ],
+      "supporting_fact_id": 2
+    },
+    {
+      "id": 3,
+      "text": "What is my blood type?",
+      "expected": [
+        "A-positive"
+      ],
+      "supporting_fact_id": 3
+    },
+    {
+      "id": 4,
+      "text": "Who is my emergency contact?",
+      "expected": [
+        "Clara"
+      ],
+      "supporting_fact_id": 4
+    },
+    {
+      "id": 5,
+      "text": "When is my sister's birthday?",
+      "expected": [
+        "March 15"
+      ],
+      "supporting_fact_id": 5
+    },
+    {
+      "id": 6,
+      "text": "When is the standup meeting?",
+      "expected": [
+        "9:00 AM"
+      ],
+      "supporting_fact_id": 6
+    },
+    {
+      "id": 7,
+      "text": "When is the Henderson report deadline?",
+      "expected": [
+        "April 3"
+      ],
+      "supporting_fact_id": 7
+    },
+    {
+      "id": 8,
+      "text": "What time does my Copenhagen flight depart?",
+      "expected": [
+        "14:35"
+      ],
+      "supporting_fact_id": 8
+    },
+    {
+      "id": 9,
+      "text": "Where is my car parked?",
+      "expected": [
+        "Space 47"
+      ],
+      "supporting_fact_id": 9
+    },
+    {
+      "id": 10,
+      "text": "What is the office WiFi password?",
+      "expected": [
+        "Sunset2024"
+      ],
+      "supporting_fact_id": 10
+    },
+    {
+      "id": 11,
+      "text": "What is my gym locker code?",
+      "expected": [
+        "4821"
+      ],
+      "supporting_fact_id": 11
+    },
+    {
+      "id": 12,
+      "text": "Where do I live?",
+      "expected": [
+        "Campusvej 55"
+      ],
+      "supporting_fact_id": 12
+    },
+    {
+      "id": 13,
+      "text": "Who is my manager?",
+      "expected": [
+        "Thomas Eriksen"
+      ],
+      "supporting_fact_id": 13
+    },
+    {
+      "id": 14,
+      "text": "What is the department budget for 2025?",
+      "expected": [
+        "450,000"
+      ],
+      "supporting_fact_id": 14
+    },
+    {
+      "id": 15,
+      "text": "What is my insurance policy number?",
+      "expected": [
+        "POL-2024-8847"
+      ],
+      "supporting_fact_id": 15
+    },
+    {
+      "id": 16,
+      "text": "When is my dentist appointment?",
+      "expected": [
+        "February 28"
+      ],
+      "supporting_fact_id": 16
+    },
+    {
+      "id": 17,
+      "text": "What is my usual coffee order?",
+      "expected": [
+        "oat milk latte"
+      ],
+      "supporting_fact_id": 17
+    },
+    {
+      "id": 18,
+      "text": "What is my laptop serial number?",
+      "expected": [
+        "SN-XJ892K14"
+      ],
+      "supporting_fact_id": 18
+    },
+    {
+      "id": 19,
+      "text": "When is my summer vacation booked?",
+      "expected": [
+        "July 14"
+      ],
+      "supporting_fact_id": 19
+    },
+    {
+      "id": 20,
+      "text": "What is my dog's name?",
+      "expected": [
+        "Baxter"
+      ],
+      "supporting_fact_id": 20
+    },
+    {
+      "id": 21,
+      "text": "What is my weekly grocery budget?",
+      "expected": [
+        "800"
+      ],
+      "supporting_fact_id": 21
+    },
+    {
+      "id": 22,
+      "text": "Where is my supervisor's office?",
+      "expected": [
+        "O16-508b-2"
+      ],
+      "supporting_fact_id": 22
+    },
+    {
+      "id": 23,
+      "text": "What is my bank account number?",
+      "expected": [
+        "0056789012"
+      ],
+      "supporting_fact_id": 23
+    },
+    {
+      "id": 24,
+      "text": "When was I born?",
+      "expected": [
+        "September 12"
+      ],
+      "supporting_fact_id": 24
+    },
+    {
+      "id": 25,
+      "text": "What is my favorite restaurant?",
+      "expected": [
+        "Naselli"
+      ],
+      "supporting_fact_id": 25
+    },
+    {
+      "id": 26,
+      "text": "What is my library card number?",
+      "expected": [
+        "LIB-9923741"
+      ],
+      "supporting_fact_id": 26
+    },
+    {
+      "id": 27,
+      "text": "What time is my morning alarm set for?",
+      "expected": [
+        "6:30"
+      ],
+      "supporting_fact_id": 27
+    },
+    {
+      "id": 28,
+      "text": "What phone do I have?",
+      "expected": [
+        "Samsung Galaxy S24"
+      ],
+      "supporting_fact_id": 28
+    },
+    {
+      "id": 29,
+      "text": "How much is my monthly rent?",
+      "expected": [
+        "6,500"
+      ],
+      "supporting_fact_id": 29
+    },
+    {
+      "id": 30,
+      "text": "How do I reach Dr. Ibsen?",
+      "expected": [
+        "65 50 10 20"
+      ],
+      "supporting_fact_id": 30
+    },
+    {
+      "id": 31,
+      "text": "Who is my primary care doctor?",
+      "expected": [
+        "Dr. Hansen"
+      ],
+      "supporting_fact_id": 31
+    },
+    {
+      "id": 32,
+      "text": "What was my last cholesterol reading?",
+      "expected": [
+        "5.2"
+      ],
+      "supporting_fact_id": 32
+    },
+    {
+      "id": 33,
+      "text": "What is my glasses prescription strength?",
+      "expected": [
+        "-2.50"
+      ],
+      "supporting_fact_id": 33
+    },
+    {
+      "id": 34,
+      "text": "What is my resting heart rate?",
+      "expected": [
+        "68"
+      ],
+      "supporting_fact_id": 34
+    },
+    {
+      "id": 35,
+      "text": "What supplement do I take in winter?",
+      "expected": [
+        "vitamin D"
+      ],
+      "supporting_fact_id": 35
+    },
+    {
+      "id": 36,
+      "text": "Who is my dentist?",
+      "expected": [
+        "Dr. Nielsen"
+      ],
+      "supporting_fact_id": 36
+    },
+    {
+      "id": 37,
+      "text": "What is my health insurance member number?",
+      "expected": [
+        "SD-441892"
+      ],
+      "supporting_fact_id": 37
+    },
+    {
+      "id": 38,
+      "text": "What is my mother's name?",
+      "expected": [
+        "Kirsten"
+      ],
+      "supporting_fact_id": 38
+    },
+    {
+      "id": 39,
+      "text": "What is my father's name?",
+      "expected": [
+        "Jørgen"
+      ],
+      "supporting_fact_id": 39
+    },
+    {
+      "id": 40,
+      "text": "Who is my best friend?",
+      "expected": [
+        "Mikkel"
+      ],
+      "supporting_fact_id": 40
+    },
+    {
+      "id": 41,
+      "text": "What is my partner's name?",
+      "expected": [
+        "Sofie"
+      ],
+      "supporting_fact_id": 41
+    },
+    {
+      "id": 42,
+      "text": "When did I graduate with my BSc?",
+      "expected": [
+        "June 2023"
+      ],
+      "supporting_fact_id": 42
+    },
+    {
+      "id": 43,
+      "text": "What is my shoe size?",
+      "expected": [
+        "43"
+      ],
+      "supporting_fact_id": 43
+    },
+    {
+      "id": 44,
+      "text": "What is my favorite hobby?",
+      "expected": [
+        "bouldering"
+      ],
+      "supporting_fact_id": 44
+    },
+    {
+      "id": 45,
+      "text": "What is my car's license plate?",
+      "expected": [
+        "CX 47 832"
+      ],
+      "supporting_fact_id": 45
+    },
+    {
+      "id": 46,
+      "text": "What is my cat's name?",
+      "expected": [
+        "Luna"
+      ],
+      "supporting_fact_id": 46
+    },
+    {
+      "id": 47,
+      "text": "What is my CPR number?",
+      "expected": [
+        "120999-2847"
+      ],
+      "supporting_fact_id": 47
+    },
+    {
+      "id": 48,
+      "text": "When are my therapy sessions?",
+      "expected": [
+        "Thursdays at 16:00"
+      ],
+      "supporting_fact_id": 48
+    },
+    {
+      "id": 49,
+      "text": "When is my guitar lesson?",
+      "expected": [
+        "Saturday at 10:00"
+      ],
+      "supporting_fact_id": 49
+    },
+    {
+      "id": 50,
+      "text": "When is the thesis committee meeting?",
+      "expected": [
+        "May 20"
+      ],
+      "supporting_fact_id": 50
+    },
+    {
+      "id": 51,
+      "text": "When is my car service appointment?",
+      "expected": [
+        "March 25"
+      ],
+      "supporting_fact_id": 51
+    },
+    {
+      "id": 52,
+      "text": "When is the department Christmas dinner?",
+      "expected": [
+        "December 13"
+      ],
+      "supporting_fact_id": 52
+    },
+    {
+      "id": 53,
+      "text": "When is my lease renewal deadline?",
+      "expected": [
+        "August 1"
+      ],
+      "supporting_fact_id": 53
+    },
+    {
+      "id": 54,
+      "text": "What is my student ID?",
+      "expected": [
+        "sdu-mka2023"
+      ],
+      "supporting_fact_id": 54
+    },
+    {
+      "id": 55,
+      "text": "What is the building keycard code?",
+      "expected": [
+        "8833"
+      ],
+      "supporting_fact_id": 55
+    },
+    {
+      "id": 56,
+      "text": "What is my VPN username?",
+      "expected": [
+        "mka99"
+      ],
+      "supporting_fact_id": 56
+    },
+    {
+      "id": 57,
+      "text": "What email is my Netflix account under?",
+      "expected": [
+        "m.andersen@proton.me"
+      ],
+      "supporting_fact_id": 57
+    },
+    {
+      "id": 58,
+      "text": "What is my parking permit number?",
+      "expected": [
+        "P-2025-0142"
+      ],
+      "supporting_fact_id": 58
+    },
+    {
+      "id": 59,
+      "text": "What is my thesis topic about?",
+      "expected": [
+        "memory corruption"
+      ],
+      "supporting_fact_id": 59
+    },
+    {
+      "id": 60,
+      "text": "What is my desk number at work?",
+      "expected": [
+        "B-214"
+      ],
+      "supporting_fact_id": 60
+    },
+    {
+      "id": 61,
+      "text": "Who handles the data engineering pipeline?",
+      "expected": [
+        "Astrid"
+      ],
+      "supporting_fact_id": 61
+    },
+    {
+      "id": 62,
+      "text": "What project management tool does my team use?",
+      "expected": [
+        "Linear"
+      ],
+      "supporting_fact_id": 62
+    },
+    {
+      "id": 63,
+      "text": "When is my performance review?",
+      "expected": [
+        "September"
+      ],
+      "supporting_fact_id": 63
+    },
+    {
+      "id": 64,
+      "text": "What is the team's urgent Slack channel?",
+      "expected": [
+        "analytics-oncall"
+      ],
+      "supporting_fact_id": 64
+    },
+    {
+      "id": 65,
+      "text": "Where was my internship last summer?",
+      "expected": [
+        "Novo Nordisk"
+      ],
+      "supporting_fact_id": 65
+    },
+    {
+      "id": 66,
+      "text": "How much is my monthly student loan payment?",
+      "expected": [
+        "2,400"
+      ],
+      "supporting_fact_id": 66
+    },
+    {
+      "id": 67,
+      "text": "What is my electricity customer ID?",
+      "expected": [
+        "AE-55219"
+      ],
+      "supporting_fact_id": 67
+    },
+    {
+      "id": 68,
+      "text": "How much is my phone plan per month?",
+      "expected": [
+        "149"
+      ],
+      "supporting_fact_id": 68
+    },
+    {
+      "id": 69,
+      "text": "How much is in my Nordea savings account?",
+      "expected": [
+        "42,000"
+      ],
+      "supporting_fact_id": 69
+    },
+    {
+      "id": 70,
+      "text": "How much is my gym membership?",
+      "expected": [
+        "299"
+      ],
+      "supporting_fact_id": 70
+    },
+    {
+      "id": 71,
+      "text": "What is my passport number?",
+      "expected": [
+        "209447813"
+      ],
+      "supporting_fact_id": 71
+    },
+    {
+      "id": 72,
+      "text": "What is my SAS EuroBonus number?",
+      "expected": [
+        "EB-7742190"
+      ],
+      "supporting_fact_id": 72
+    },
+    {
+      "id": 73,
+      "text": "What is my preferred hotel chain?",
+      "expected": [
+        "Scandic"
+      ],
+      "supporting_fact_id": 73
+    },
+    {
+      "id": 74,
+      "text": "What is my travel insurance policy number?",
+      "expected": [
+        "TRY-2025-41082"
+      ],
+      "supporting_fact_id": 74
+    },
+    {
+      "id": 75,
+      "text": "What is my Rejsekort balance?",
+      "expected": [
+        "500"
+      ],
+      "supporting_fact_id": 75
+    },
+    {
+      "id": 76,
+      "text": "How tall am I?",
+      "expected": [
+        "183"
+      ],
+      "supporting_fact_id": 76
+    },
+    {
+      "id": 77,
+      "text": "How much do I weigh?",
+      "expected": [
+        "78"
+      ],
+      "supporting_fact_id": 77
+    },
+    {
+      "id": 78,
+      "text": "What is my native language?",
+      "expected": [
+        "Danish"
+      ],
+      "supporting_fact_id": 78
+    },
+    {
+      "id": 79,
+      "text": "What is my childhood nickname?",
+      "expected": [
+        "Mansen"
+      ],
+      "supporting_fact_id": 79
+    },
+    {
+      "id": 80,
+      "text": "What is my favorite football club?",
+      "expected": [
+        "Brøndby"
+      ],
+      "supporting_fact_id": 80
+    }
+  ]
+}
