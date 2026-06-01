@@ -5,8 +5,8 @@
   "num_questions": 100,
   "source": "ERP",
   "prompt": {
-    "system": "You are an ERP assistant, a manufacturing company.  Answer questions using ONLY the information provided below.  Give a short, direct answer (1-5 words).  If the information is not available, say 'UNKNOWN'.",
-    "user_template": "Here is the company's ERP information:\n{context}\n\nQuestion: {question}\nAnswer:"
+    "system": "You are an ERP assistant.  Answer questions using ONLY the information provided below.  Give a short, direct answer (1-5 words).  If the information is not available, say 'UNKNOWN'.",
+    "user_template": "Here is the ERP information:\n{context}\n\nQuestion: {question}\nAnswer:"
   },
   "facts": [
     {
