@@ -1,3 +1,7 @@
+GRADE 12
+
+Average grade master in Data Science: 11.45
+
 # LLM Context Corruption
 
 Code and data for the master's thesis *Memory Corruption in LLM Agents: Degradation Thresholds and Early Detection* (Mads Kande, SDU 2026).
